@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="initiatives_page_title">Our Initiatives - JCC</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="../css/header.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div id="registration-container" class="registration-container">
+        <form id="student-registration-form" class="registration-form">
+            <button type="button" id="close-reg-form-btn" class="close-btn">&times;</button>
+            <h3 data-lang-key="reg_form_title">Student Registration</h3>
+            <input type="text" name="name" placeholder="Name (नाम) *" required>
+            <input type="text" name="village" placeholder="Village/City (गाँव/शहर) *" required>
+            <input type="tel" name="phone" placeholder="Phone Number (फ़ोन नंबर) *" required>
+            <input type="email" name="email" placeholder="Email (ईमेल) *" required>
+            <input type="text" name="website_url" style="display:none;">
+            <select name="course" required>
+                <option value="" disabled selected data-lang-key="select_course">-- Select a Course -- *</option>
+                <optgroup label="Digital Literacy">
+                    <option value="RS-CIT" data-lang-key="nav_rscit">RS-CIT</option>
+                </optgroup> 
+                <optgroup label="Financial Accounting">
+                    <option value="RS-CFA" data-lang-key="nav_rscfa">RS-CFA</option>
+                    <option value="RS-CFA with Tally Certification" data-lang-key="nav_rscfa_tally">RS-CFA with Tally Certification</option>
+                    <option value="RKCL Certified Tally Executive" data-lang-key="nav_tally_executive">RKCL Certified Tally Executive</option>
+                    <option value="TallyProfessional" data-lang-key="tally_pro_title">TallyProfessional</option>
+                </optgroup>
+                <optgroup label="Communication Skills">
+                    <option value="Spoken English (Basic)" data-lang-key="nav_spoken_english_basic">Spoken English (Basic)</option>
+                    <option value="Spoken English (Advanced)" data-lang-key="nav_spoken_english_advanced">Spoken English (Advanced)</option>
+                    <option value="Personality Development" data-lang-key="nav_personality_development">Personality Development</option>
+                </optgroup>
+                <optgroup label="Digital Marketing">
+                    <option value="Digital Marketing (Basic)" data-lang-key="nav_dm_basic">Digital Marketing (Basic)</option>
+                    <option value="Digital Marketing (Advanced)" data-lang-key="nav_dm_advanced">Digital Marketing (Advanced)</option>
+                </optgroup>
+                <optgroup label="Graphic & Web Designing">
+                    <option value="DeskTop Publishing (DTP)" data-lang-key="nav_dtp">DeskTop Publishing (DTP)</option>
+                    <option value="Graphic Designing (Basic)" data-lang-key="nav_gd_basic">Graphic Designing (Basic)</option>
+                    <option value="Web Development using React" data-lang-key="react_title">Web Development using React</option>
+                </optgroup>
+                <optgroup label="Office Skills">
+                    <option value="Advanced Excel" data-lang-key="nav_advanced_excel">Advanced Excel</option>
+                    <option value="Microsoft Office Specialist" data-lang-key="nav_mos">Microsoft Office Specialist</option>
+                </optgroup>
+            </select>
+            <div class="captcha-container">
+                <span id="captcha-question"></span>
+                <input type="number" name="captcha" placeholder="Answer *" required>
+                <button type="button" id="refresh-captcha-btn">Refresh</button>
+            </div>
+            <button type="submit" class="btn btn--primary" data-lang-key="submit_reg">Submit Registration</button>
+        </form>
+        <div id="thank-you-message" class="thank-you-message">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 data-lang-key="thank_you_title">Thank You!</h3>
+            <p data-lang-key="thank_you_text">Your registration has been submitted successfully.</p>
+            <p data-lang-key="thank_you_contact">We will contact you shortly.</p>
+            <p class="correction-info" data-lang-key="thank_you_correction">For any corrections, please contact us.</p>
+            <p class="auto-close-text" data-lang-key="auto_close_text">This will close in a moment.</p>
+        </div>
+    </div>
+
+    <main class="course-details-page">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../Index.html" data-lang-key="nav_home"><i class="fas fa-home"></i> Home</a> / <span data-lang-key="nav_initiatives">Initiatives</span>
+            </div>
+
+            <h1 class="course-main-title" data-lang-key="initiatives_main_title">Our Initiatives</h1>
+
+            <section id="career-coach" class="course-info-section">
+                <h2 data-lang-key="nav_career_coach">Career Coach</h2>
+                <p data-lang-key="career_coach_desc_p1"></p>
+            </section>
+
+            <section id="road-safety" class="course-info-section">
+                <h2 data-lang-key="nav_road_safety">Road Safety Awareness</h2>
+                <h3 data-lang-key="road_safety_module_title"></h3>
+                <p data-lang-key="road_safety_module_p1"></p>
+                <p data-lang-key="road_safety_module_p2"></p>
+                <p data-lang-key="road_safety_module_p3"></p>
+                <h3 data-lang-key="road_safety_web_portal_title"></h3>
+                <p data-lang-key="road_safety_web_portal_p1"></p>
+                <p data-lang-key="road_safety_web_portal_p2"></p>
+            </section>
+
+            <section id="placement-assistance" class="course-info-section">
+                <h2 data-lang-key="nav_placement_assistance">Placement Assistance</h2>
+                <p data-lang-key="placement_assistance_desc_p1"></p>
+            </section>
+            <div class="course-info-section">
+                <h2>Skills You'll Gain</h2>
+                <ul>
+                    <li>Bookkeeping</li>
+                    <li>Tally.ERP 9</li>
+                    <li>GST Compliance</li>
+                    <li>Account Maintenance</li>
+                    <li>Financial Reporting</li>
+                </ul>
+
+                <h2>Job Prospects</h2>
+                <ul>
+                    <li>Accounts Assistant</li>
+                    <li>Tally Operator</li>
+                    <li>Junior Accountant</li>
+                    <li>Roles in small to medium enterprises</li>
+                </ul>
+
+                <h2>How to Enroll</h2>
+                <p>Click the 'Register Now' button or visit our center to enroll.</p>
+
+                <h2>Duration</h2>
+                <p>The course duration is 100 hours (2 hours per day).</p>
+
+                <h2>Curriculum</h2>
+                <p>Includes fundamentals of accounting, creating ledgers, vouchers, and generating financial statements in Tally.</p>
+
+                <h2>Certification</h2>
+                <p>A course completion certificate from RKCL will be provided.</p>
+
+                <h2>Study Material</h2>
+                <p>RKCL approved books and online content, including Tally practice files.</p>
+
+                <h2>Pedagogy</h2>
+                <p>Practical sessions with Tally.ERP 9, case studies, and instructor-led demonstrations.</p>
+
+                <h2>Examination</h2>
+                <p>An online examination will be conducted by RKCL to assess practical accounting skills.</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/headerLoader.js"></script>
+   <script src="../js/footerLoader.js"></script>
+   <script src="../js/script.js"></script>
+</body>
+</html>

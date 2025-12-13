@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="react_dev_page_title">Web Development using React - JCC</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="../css/header.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div id="registration-container" class="registration-container">
+        <form id="student-registration-form" class="registration-form">
+            <button type="button" id="close-reg-form-btn" class="close-btn">&times;</button>
+            <h3 data-lang-key="reg_form_title">Student Registration</h3>
+            <input type="text" name="name" placeholder="Name (नाम) *" required>
+            <input type="text" name="village" placeholder="Village/City (गाँव/शहर) *" required>
+            <input type="tel" name="phone" placeholder="Phone Number (फ़ोन नंबर) *" required>
+            <input type="email" name="email" placeholder="Email (ईमेल) *" required>
+            <input type="text" name="website_url" style="display:none;">
+            <select name="course" required>
+                <option value="" disabled selected data-lang-key="select_course">-- Select a Course -- *</option>
+                <optgroup label="Digital Literacy">
+                    <option value="RS-CIT" data-lang-key="nav_rscit">RS-CIT</option>
+                </optgroup> 
+                <optgroup label="Financial Accounting">
+                    <option value="RS-CFA" data-lang-key="nav_rscfa">RS-CFA</option>
+                    <option value="RS-CFA with Tally Certification" data-lang-key="nav_rscfa_tally">RS-CFA with Tally Certification</option>
+                    <option value="RKCL Certified Tally Executive" data-lang-key="nav_tally_executive">RKCL Certified Tally Executive</option>
+                    <option value="TallyProfessional" data-lang-key="tally_pro_title">TallyProfessional</option>
+                </optgroup>
+                <optgroup label="Communication Skills">
+                    <option value="Spoken English (Basic)" data-lang-key="nav_spoken_english_basic">Spoken English (Basic)</option>
+                    <option value="Spoken English (Advanced)" data-lang-key="nav_spoken_english_advanced">Spoken English (Advanced)</option>
+                    <option value="Personality Development" data-lang-key="nav_personality_development">Personality Development</option>
+                </optgroup>
+                <optgroup label="Digital Marketing">
+                    <option value="Digital Marketing (Basic)" data-lang-key="nav_dm_basic">Digital Marketing (Basic)</option>
+                    <option value="Digital Marketing (Advanced)" data-lang-key="nav_dm_advanced">Digital Marketing (Advanced)</option>
+                </optgroup>
+                <optgroup label="Graphic & Web Designing">
+                    <option value="DeskTop Publishing (DTP)" data-lang-key="nav_dtp">DeskTop Publishing (DTP)</option>
+                    <option value="Graphic Designing (Basic)" data-lang-key="nav_gd_basic">Graphic Designing (Basic)</option>
+                    <option value="Web Development using React" data-lang-key="react_title">Web Development using React</option>
+                </optgroup>
+                <optgroup label="Office Skills">
+                    <option value="Advanced Excel" data-lang-key="nav_advanced_excel">Advanced Excel</option>
+                    <option value="Microsoft Office Specialist" data-lang-key="nav_mos">Microsoft Office Specialist</option>
+                </optgroup>
+            </select>
+            <div class="captcha-container">
+                <span id="captcha-question"></span>
+                <input type="number" name="captcha" placeholder="Answer *" required>
+                <button type="button" id="refresh-captcha-btn">Refresh</button>
+            </div>
+            <button type="submit" class="btn btn--primary" data-lang-key="submit_reg">Submit Registration</button>
+        </form>
+        <div id="thank-you-message" class="thank-you-message">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 data-lang-key="thank_you_title">Thank You!</h3>
+            <p data-lang-key="thank_you_text">Your registration has been submitted successfully.</p>
+            <p data-lang-key="thank_you_contact">We will contact you shortly.</p>
+            <p class="correction-info" data-lang-key="thank_you_correction">For any corrections, please contact us.</p>
+            <p class="auto-close-text" data-lang-key="auto_close_text">This will close in a moment.</p>
+        </div>
+    </div>
+
+    <section class="course-details-section"> 
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../Index.html" data-lang-key="nav_home"><i class="fas fa-home"></i> Home</a> / <a href="../Index.html#tab-web-development" data-lang-key="nav_courses">Courses</a> / <span data-lang-key="react_title">Web Development using React</span>
+            </div>
+
+
+            <div class="course-details-grid">
+                <div class="course-content-area">
+                    <h1 class="course-main-title" data-lang-key="react_full_title">Web Development using React</h1> 
+                    <p data-lang-key="react_p1">React is a powerful JavaScript library for building modern, fast, and scalable user interfaces. This course will take you from the fundamentals of React to advanced concepts, enabling you to build dynamic single-page applications (SPAs).</p>
+                    <p data-lang-key="react_p2">You will learn about components, JSX, state, props, hooks, and state management. This course is ideal for aspiring front-end developers who want to master one of the most in-demand skills in the web development industry.</p>
+                </div>
+    
+                <div class="enroll-section">
+                    <div class="enroll-icon">
+                        <i class="fas fa-user-plus"></i> 
+                    </div>
+                    <div class="enroll-text">
+                        <h3 data-lang-key="enroll_today">ENROLL TODAY</h3>
+                        <p data-lang-key="enroll_desc">To enroll in this course, Please submit your details here</p>
+                    </div>
+                    <div class="enroll-button">
+                        <a href="../Index.html#open-reg-form-btn" class="btn btn--primary" data-lang-key="enroll_now">ENROLL NOW</a>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="course-highlights-section">
+        <div class="container">
+            <h2 class="section-title" data-lang-key="react_highlights_title">कोर्स की मुख्य विशेषताएँ</h2>
+            <div class="highlights-grid">
+                <div class="highlight-item"><i class="fas fa-check-circle"></i> <span data-lang-key="react_highlight_1">आधुनिक फ्रंट-एंड डेवलपमेंट सीखें</span></div>
+                <div class="highlight-item"><i class="fas fa-check-circle"></i> <span data-lang-key="react_highlight_2">सिंगल पेज एप्लीकेशन (SPAs) बनाना</span></div>
+                <div class="highlight-item"><i class="fas fa-check-circle"></i> <span data-lang-key="react_highlight_3">घटक-आधारित आर्किटेक्चर पर ध्यान दें</span></div>
+                <div class="highlight-item"><i class="fas fa-check-circle"></i> <span data-lang-key="react_highlight_4">वास्तविक दुनिया की परियोजनाओं पर व्यावहारिक अनुभव</span></div>
+                <div class="highlight-item"><i class="fas fa-check-circle"></i> <span data-lang-key="react_highlight_5">उच्च-मांग वाले कौशल के साथ नौकरी के लिए तैयार रहें</span></div>
+                <div class="highlight-item"><i class="fas fa-check-circle"></i> <span data-lang-key="react_highlight_6">विशेषज्ञ प्रशिक्षकों से सीखें</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="course-info-grid">
+        <div class="container">
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-cogs"></i></div>
+                <h3 data-lang-key="course_nav_skills">Skills You'll Gain</h3>
+                <p data-lang-key="react_skills_desc">React Components, JSX, State & Props, Hooks, State Management (Redux/Context API), Routing.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-briefcase"></i></div>
+                <h3 data-lang-key="course_nav_jobs">Job Prospects</h3>
+                <p data-lang-key="react_jobs_desc">Front-End Developer, React Developer, UI Developer, JavaScript Developer.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-user-plus"></i></div>
+                <h3 data-lang-key="course_nav_enroll">How to Enroll</h3>
+                <p data-lang-key="react_enroll_desc">Click the 'Register Now' button or visit our center to enroll.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-clock"></i></div>
+                <h3 data-lang-key="course_nav_duration">Duration</h3>
+                <p data-lang-key="react_duration_desc">The course duration is typically 3-4 months.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-book-open"></i></div>
+                <h3 data-lang-key="course_nav_curriculum">Curriculum</h3>
+                <ul class="curriculum-list" data-lang-key="react_curriculum_list">
+                    <li>React और JSX की मूल बातें</li>
+                    <li>घटक, स्टेट और प्रॉप्स</li>
+                    <li>रिएक्ट हुक्स (useState, useEffect)</li>
+                    <li>फॉर्म और इवेंट्स को संभालना</li>
+                    <li>रिएक्ट राउटर के साथ रूटिंग</li>
+                    <li>Redux या कॉन्टेक्स्ट API के साथ स्टेट मैनेजमेंट</li>
+                    <li>API के साथ काम करना</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-clipboard-list"></i></div>
+                <h3 data-lang-key="course_nav_prerequisites">आवश्यक शर्तें</h3>
+                <p data-lang-key="react_prerequisites_desc">HTML, CSS और JavaScript (विशेषकर ES6+) का बुनियादी ज्ञान आवश्यक है।</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-certificate"></i></div>
+                <h3 data-lang-key="course_nav_certification">Certification</h3>
+                <p data-lang-key="react_certification_desc">A course completion certificate will be provided to showcase your skills.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-book"></i></div>
+                <h3 data-lang-key="course_nav_material">Study Material</h3>
+                <p data-lang-key="react_material_desc">Comprehensive React documentation, code examples, and project files.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h3 data-lang-key="course_nav_pedagogy">Pedagogy</h3>
+                <p data-lang-key="react_pedagogy_desc">Hands-on coding sessions, real-world project development, and expert code reviews.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-file-alt"></i></div>
+                <h3 data-lang-key="course_nav_exam">Examination</h3>
+                <p data-lang-key="react_exam_desc">Practical coding challenges and a final project submission to evaluate React development skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/headerLoader.js"></script>
+    <script src="../js/footerLoader.js"></script>
+</body>
+</html>

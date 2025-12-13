@@ -1,0 +1,267 @@
+/* form-style.css - New styles for the registration form */
+
+/* Logo styles */
+.form-logo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-logo img {
+    max-width: 150px; /* Adjust size as needed */
+    height: auto;
+}
+
+/* General form container improvements */
+.registration-container {
+    background-color: rgba(0, 0, 0, 0.7); /* Darker, more prominent overlay */
+}
+
+/* Form panel styling */
+.registration-form {
+    background: linear-gradient(135deg, #ffffff, #eef2f7); /* Brighter, cleaner gradient */
+    border: 1px solid #d8e0e8; /* Lighter border */
+    border-radius: 16px; /* Even more rounded corners for a softer look */
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15); /* Softer, deeper shadow */
+    padding: 45px; /* Generous padding */
+    max-width: 600px; /* Wider form for better spacing */
+}
+
+/* Form heading */
+.registration-form h3 {
+    color: #2c3e50; /* Darker, more serious primary color */
+    font-size: 2.2em; /* Larger heading */
+    margin-bottom: 15px; /* Adjusted margin */
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Form description */
+.registration-form p {
+    color: #555;
+    margin-bottom: 30px; /* More space below description */
+    font-size: 1.1em;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* Label styling */
+.registration-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-size: 1em;
+    font-weight: 600;
+    text-align: left;
+}
+
+.captcha-container label {
+    margin-bottom: 10px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Input and select fields */
+.registration-form input[type="text"],
+.registration-form input[type="tel"],
+.registration-form input[type="email"],
+.registration-form input[type="number"],
+.registration-form select {
+    width: 100%; /* Full width for consistency */
+    padding: 14px 18px; /* Larger padding for easier interaction */
+    margin-bottom: 20px; /* More space between fields */
+    border: 2px solid #aeb8c4; /* Clearer border */
+    border-radius: 8px; /* Slightly more rounded */
+    font-size: 1.05em; /* Slightly larger text */
+    color: #333;
+    background-color: #fff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.registration-form input[type="text"]:focus,
+.registration-form input[type="tel"]:focus,
+.registration-form input[type="email"]:focus,
+.registration-form input[type="number"]:focus,
+.registration-form select:focus {
+    border-color: var(--primary-color); /* Highlight on focus */
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.15); /* Softer, larger glow */
+    outline: none;
+}
+
+.registration-form select {
+    appearance: none; /* Remove default select arrow */
+    background-image: url('data:image/svg+xml;charset=UTF-8,%3csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"%3e%3cpath fill="none" stroke="%23343a40" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 5l6 6 6-6"/%3e%3c/svg%3e');
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+/* Style for input fields with errors */
+.input-error {
+    border-color: #e74c3c !important; /* Red border for errors */
+    box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.15) !important; /* Red glow */
+}
+
+/* Error message styling */
+#form-error-message {
+    color: #e74c3c;
+    background-color: rgba(231, 76, 60, 0.1);
+    border: 1px solid rgba(231, 76, 60, 0.2);
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+
+/* Captcha container */
+.captcha-container {
+    background-color: #f0f4f8;
+    border: 1px solid #d4dae0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.captcha-container span {
+    font-size: 1.4em;
+    color: #2c3e50;
+}
+
+.captcha-container input[type="number"] {
+    flex-grow: 1;
+    margin: 0 10px;
+    padding: 10px;
+    border: 1px solid #aeb8c4;
+    border-radius: 6px;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.captcha-container button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+}
+
+.captcha-container button:hover {
+    background-color: #5a6268;
+}
+
+/* Submit button */
+.registration-form .btn {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.2em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 8px; /* Less rounded than the pill-shaped general buttons */
+    background: linear-gradient(45deg, var(--primary-color), var(--primary-color-dark));
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+.registration-form .btn:hover {
+    transform: translateY(-4px); /* Slightly higher lift */
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.5); /* More prominent glow */
+}
+
+/* Close button */
+.close-btn {
+    font-size: 30px; /* Larger close button */
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+    color: #333;
+    transform: rotate(90deg); /* Add a subtle rotation */
+}
+
+/* Thank You Message Styling */
+.thank-you-message {
+    background: linear-gradient(135deg, #e6ffe6, #d4ffdd); /* Light green gradient */
+    border: 1px solid #a0e6b0;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    max-width: 550px;
+    width: 90%;
+}
+
+.thank-you-message .success-icon {
+    font-size: 4em; /* Larger success icon */
+    color: #28a745;
+}
+
+.thank-you-message h3 {
+    color: #28a745;
+    font-size: 2em;
+}
+
+.thank-you-message p {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.thank-you-message .correction-info a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.thank-you-message .correction-info a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments for the form */
+@media (max-width: 768px) {
+    .registration-form, .thank-you-message {
+        padding: 25px;
+        width: 95%; /* Make it slightly wider on smaller screens */
+    }
+
+    .registration-form h3 {
+        font-size: 1.8em;
+    }
+
+    .registration-form p {
+        font-size: 1em;
+    }
+
+    .registration-form input[type="text"],
+    .registration-form input[type="tel"],
+    .registration-form input[type="email"],
+    .registration-form input[type="number"],
+    .registration-form select {
+        padding: 12px 15px;
+        font-size: 1em;
+    }
+
+    .captcha-container {
+        flex-direction: column; /* Stack captcha elements */
+        gap: 15px;
+    }
+
+    .captcha-container input[type="number"] {
+        margin: 0; /* Remove horizontal margin when stacked */
+    }
+
+    .captcha-container span {
+        margin-bottom: 5px;
+    }
+
+    .registration-form .btn {
+        font-size: 1.1em;
+        padding: 12px 15px;
+    }
+}

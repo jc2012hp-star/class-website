@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="seb_page_title">Spoken English (Basic) - JCC</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div id="registration-container" class="registration-container">
+        <form id="student-registration-form" class="registration-form">
+            <button type="button" id="close-reg-form-btn" class="close-btn">&times;</button>
+            <h3 data-lang-key="reg_form_title">Student Registration</h3>
+            <input type="text" name="name" placeholder="Name (नाम) *" required>
+            <input type="text" name="village" placeholder="Village/City (गाँव/शहर) *" required>
+            <input type="tel" name="phone" placeholder="Phone Number (फ़ोन नंबर) *" required>
+            <input type="email" name="email" placeholder="Email (ईमेल) *" required>
+            <!-- Honeypot Field for spam prevention -->
+            <input type="text" name="website_url" style="display:none;">
+            <select name="course" required>
+                <option value="" disabled selected data-lang-key="select_course">-- Select a Course -- *</option>
+                <optgroup label="Digital Literacy">
+                    <option value="RS-CIT" data-lang-key="nav_rscit">RS-CIT</option>
+                </optgroup>
+                <optgroup label="Financial Accounting">
+                    <option value="RS-CFA" data-lang-key="nav_rscfa">RS-CFA</option>
+                    <option value="RS-CFA with Tally Certification" data-lang-key="nav_rscfa_tally">RS-CFA with Tally Certification</option>
+                    <option value="RKCL Certified Tally Executive" data-lang-key="nav_tally_executive">RKCL Certified Tally Executive</option>
+                </optgroup>
+                <optgroup label="Communication Skills">
+                    <option value="Spoken English (Basic)" data-lang-key="nav_spoken_english_basic">Spoken English (Basic)</option>
+                    <option value="Spoken English (Advanced)" data-lang-key="nav_spoken_english_advanced">Spoken English (Advanced)</option>
+                </optgroup>
+                <optgroup label="Digital Marketing">
+                    <option value="Digital Marketing (Basic)" data-lang-key="nav_dm_basic">Digital Marketing (Basic)</option>
+                    <option value="Digital Marketing (Advanced)" data-lang-key="nav_dm_advanced">Digital Marketing (Advanced)</option>
+                </optgroup>
+                <optgroup label="Graphic & Web Designing">
+                    <option value="DeskTop Publishing (DTP)" data-lang-key="nav_dtp">DeskTop Publishing (DTP)</option>
+                    <option value="Graphic Designing (Basic)" data-lang-key="nav_gd_basic">Graphic Designing (Basic)</option>
+                    <option value="Web Development using React" data-lang-key="react_title">Web Development using React</option>
+                </optgroup>
+                <optgroup label="Office Skills">
+                    <option value="Advanced Excel" data-lang-key="nav_advanced_excel">Advanced Excel</option>
+                    <option value="Microsoft Office Specialist" data-lang-key="nav_mos">Microsoft Office Specialist</option>
+                </optgroup>
+            </select>
+            <div class="captcha-container">
+                <span id="captcha-question"></span>
+                <input type="number" name="captcha" placeholder="Answer *" required>
+                <button type="button" id="refresh-captcha-btn">Refresh</button>
+            </div>
+            <div class="terms-container">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    <span data-lang-key="terms_agree">I agree to the</span>
+                    <a href="terms.html" target="_blank" data-lang-key="terms_link">Terms and Conditions</a>*
+                </label>
+            </div>
+            <button type="submit" class="btn btn--primary" data-lang-key="submit_reg">Submit Registration</button>
+        </form>
+        <div id="thank-you-message" class="thank-you-message">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 data-lang-key="thank_you_title">Thank You!</h3>
+            <p data-lang-key="thank_you_text">Your registration has been submitted successfully.</p>
+            <p data-lang-key="thank_you_contact">We will contact you shortly.</p>
+            <p class="correction-info" data-lang-key="thank_you_correction">For any corrections, please contact us.</p>
+            <p class="auto-close-text" data-lang-key="auto_close_text">This will close in a moment.</p>
+        </div>
+    </div>
+
+    <section class="course-details-section">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="Index.html" data-lang-key="nav_home"><i class="fas fa-home"></i> Home</a> / <a href="Index.html#tab-communication-skills" data-lang-key="nav_courses">Courses</a> / <span data-lang-key="nav_spoken_english_basic">Spoken English (Basic)</span>
+            </div>
+
+            <div class="course-content-area">
+                <h1 class="course-main-title" data-lang-key="seb_full_title_original">Spoken English (Basic)</h1>
+                <p data-lang-key="seb_p1_original">This course is designed for beginners who want to build a strong foundation in English communication. It focuses on basic grammar, vocabulary, and day-to-day conversation skills.</p>
+                <p data-lang-key="seb_p2_original">Our interactive sessions and practical exercises help students overcome hesitation and start speaking English with confidence. This course is ideal for students, job aspirants, and anyone looking to improve their English.</p>
+                <p data-lang-key="seb_p3_original">Join us to take your first step towards fluent English communication and open up new opportunities in your personal and professional life.</p>
+            </div>
+
+            <div class="enroll-section">
+                <div class="enroll-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <div class="enroll-text">
+                    <h3 data-lang-key="enroll_today">ENROLL TODAY</h3>
+                    <p data-lang-key="enroll_desc">To enroll in this course, Please submit your details here</p>
+                </div>
+                <div class="enroll-button">
+                    <a href="Index.html#open-reg-form-btn" class="btn btn--primary" data-lang-key="enroll_now">ENROLL NOW</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="course-info-grid">
+        <div class="container">
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-cogs"></i></div>
+                <h3 data-lang-key="course_nav_skills">Skills You'll Gain</h3>
+                <p data-lang-key="seb_skills_desc_original">Basic Grammar, Vocabulary Building, Conversational Skills, Pronunciation.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-briefcase"></i></div>
+                <h3 data-lang-key="course_nav_jobs">Job Prospects</h3>
+                <p data-lang-key="seb_jobs_desc_original">Improves job prospects in customer service, retail, and front-office roles.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-user-plus"></i></div>
+                <h3 data-lang-key="course_nav_enroll">How to Enroll</h3>
+                <p data-lang-key="seb_enroll_desc_original">Click the 'Register Now' button or visit our center to enroll.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-clock"></i></div>
+                <h3 data-lang-key="course_nav_duration">Duration</h3>
+                <p data-lang-key="seb_duration_desc_original">The course duration is typically 2-3 months.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-book-open"></i></div>
+                <h3 data-lang-key="course_nav_curriculum">Curriculum</h3>
+                <p data-lang-key="seb_curriculum_desc_original">Focuses on day-to-day conversation, basic grammar rules, and vocabulary.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-certificate"></i></div>
+                <h3 data-lang-key="course_nav_certification">Certification</h3>
+                <p data-lang-key="seb_certification_desc_original">A course completion certificate will be provided.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-book"></i></div>
+                <h3 data-lang-key="course_nav_material">Study Material</h3>
+                <p data-lang-key="seb_material_desc">Comprehensive study materials and practice exercises will be provided.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h3 data-lang-key="course_nav_pedagogy">Pedagogy</h3>
+                <p data-lang-key="seb_pedagogy_desc">Interactive sessions, role-playing, group discussions, and practical communication scenarios.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-file-alt"></i></div>
+                <h3 data-lang-key="course_nav_exam">Examination</h3>
+                <p data-lang-key="seb_exam_desc">Regular assessments and a final practical examination to evaluate communication skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/headerLoader.js"></script>
+    <script src="../js/footerLoader.js"></script>
+</body>
+</html>

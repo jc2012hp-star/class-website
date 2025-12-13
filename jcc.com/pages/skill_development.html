@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Development Programs - JCC</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div id="registration-container" class="registration-container">
+        <form id="student-registration-form" class="registration-form">
+            <button type="button" id="close-reg-form-btn" class="close-btn">&times;</button>
+            <h3 data-lang-key="reg_form_title">Student Registration</h3>
+            <input type="text" name="name" placeholder="Name (नाम) *" required>
+            <input type="text" name="village" placeholder="Village/City (गाँव/शहर) *" required>
+            <input type="tel" name="phone" placeholder="Phone Number (फ़ोन नंबर) *" required>
+            <input type="email" name="email" placeholder="Email (ईमेल) *" required>
+            <!-- Honeypot Field for spam prevention -->
+            <input type="text" name="website_url" style="display:none;">
+            <select name="course" required>
+                <option value="" disabled selected data-lang-key="select_course">-- Select a Course -- *</option>
+                <optgroup label="Digital Literacy">
+                    <option value="RS-CIT" data-lang-key="nav_rscit">RS-CIT</option>
+                </optgroup>
+                <optgroup label="Financial Accounting">
+                    <option value="RS-CFA" data-lang-key="nav_rscfa">RS-CFA</option>
+                    <option value="RS-CFA with Tally Certification" data-lang-key="nav_rscfa_tally">RS-CFA with Tally Certification</option>
+                    <option value="RKCL Certified Tally Executive" data-lang-key="nav_tally_executive">RKCL Certified Tally Executive</option>
+                    <option value="TallyProfessional" data-lang-key="tally_pro_title">TallyProfessional</option>
+                </optgroup>
+                <optgroup label="Communication Skills">
+                    <option value="Spoken English (Basic)" data-lang-key="nav_spoken_english_basic">Spoken English (Basic)</option>
+                    <option value="Spoken English (Advanced)" data-lang-key="nav_spoken_english_advanced">Spoken English (Advanced)</option>
+                    <option value="Personality Development" data-lang-key="nav_personality_development">Personality Development</option>
+                </optgroup>
+                <optgroup label="Digital Marketing">
+                    <option value="Digital Marketing (Basic)" data-lang-key="nav_dm_basic">Digital Marketing (Basic)</option>
+                </optgroup>
+                <optgroup label="Graphic & Web Designing">
+                    <option value="DeskTop Publishing (DTP)" data-lang-key="nav_dtp">DeskTop Publishing (DTP)</option>
+                    <option value="Graphic Designing (Basic)" data-lang-key="nav_gd_basic">Graphic Designing (Basic)</option>
+                    <option value="Web Development using React" data-lang-key="react_title">Web Development using React</option>
+                </optgroup>
+                <optgroup label="Python Programming">
+                    <option value="Python Programming (Basic)" data-lang-key="nav_python_basic">Python Programming (Basic)</option>
+                    <option value="Python Programming (Advanced)" data-lang-key="nav_python_advanced">Python Programming (Advanced)</option>
+                </optgroup>
+                <optgroup label="Office Skills">
+                    <option value="Advanced Excel" data-lang-key="nav_advanced_excel">Advanced Excel</option>
+                    <option value="Microsoft Office Specialist" data-lang-key="nav_mos">Microsoft Office Specialist</option>
+                </optgroup>
+            </select>
+            <div class="terms-container">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    <span data-lang-key="terms_agree">I agree to the</span>
+                    <a href="terms.html" target="_blank" data-lang-key="terms_link">Terms and Conditions</a>*
+                </label>
+            </select>
+            <div class="captcha-container">
+                <span id="captcha-question"></span>
+                <input type="number" name="captcha" placeholder="Answer *" required>
+                <button type="button" id="refresh-captcha-btn">Refresh</button>
+            </div>
+            <button type="submit" class="btn btn--primary" data-lang-key="submit_reg">Submit Registration</button>
+        </form>
+        <div id="thank-you-message" class="thank-you-message">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 data-lang-key="thank_you_title">Thank You!</h3>
+            <p data-lang-key="thank_you_text">Your registration has been submitted successfully.</p>
+            <p data-lang-key="thank_you_contact">We will contact you shortly.</p>
+            <p class="correction-info" data-lang-key="thank_you_correction">For any corrections, please contact us.</p>
+            <p class="auto-close-text" data-lang-key="auto_close_text">This will close in a moment.</p>
+        </div>
+    </div>
+    <section class="skill-programs">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2 class="mb-2">Skill Development Programs</h2>
+                        <p>RKCL provides best-in-class cutting edge job oriented courses across various skills like <br> Digital Literacy & Financial Accounting, Communication Skills, Digital Marketing, Graphic Designing, Web Development & Office Skills</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="tabs-container">
+                    <ul class="tab-buttons clearfix">
+                        <li data-tab="#tab-digital-literacy" class="tab-button active">
+                            <a class="tab-link">
+                                <h3>Digital Literacy</h3>
+                            </a>
+                        </li>
+                        <li data-tab="#tab-financial-accounting" class="tab-button">
+                            <a class="tab-link">
+                                <h3>Financial Accounting</h3>
+                            </a>
+                        </li>
+                        <li data-tab="#tab-communication-skills" class="tab-button">
+                            <a class="tab-link">
+                                <h3>Communication Skills</h3>
+                            </a>
+                        </li>
+                        <li data-tab="#tab-digital-marketing" class="tab-button">
+                            <a class="tab-link">
+                                <h3>Digital Marketing</h3>
+                            </a>
+                        </li>
+                        <li data-tab="#tab-graphic-designing" class="tab-button">
+                            <a class="tab-link">
+                                <h3>Graphic Designing</h3>
+                            </a>
+                        </li>
+                        <li data-tab="#tab-web-development" class="tab-button">
+                            <a class="tab-link">
+                                <h3>Web Development</h3>
+                            </a>
+                        </li>
+                        <li data-tab="#tab-office-skills" class="tab-button">
+                            <a class="tab-link">
+                                <h3>Office Skills</h3>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content-wrapper">
+                    <div class="tab-content active" id="tab-digital-literacy">
+                        <div class="course-card">
+                            <div class="row">
+                                <div class="course-card__content">
+                                    <div class="course-card__title text-center" data-lang-key="rscit_title"> RS-CIT </div>
+                                    <p data-lang-key="rscit_desc_short"></p>
+                                        <div class="card-footer text-center">
+                                            <div class="mt-2"> <a class="btn btn--primary" href="rscit.html">
+                                                    <span class="btn__text">
+                                                        <i class="icon-right-arrow-1"></i> See More
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="tab-content" id="tab-financial-accounting">
+                        <div class="course-card">
+                            <div class="course-card__content">
+                                <div class="course-card__title text-center" data-lang-key="rscfa_title"> RS-CFA </div>
+                                <p data-lang-key="rscfa_desc_short"></p>
+                                        <div class="card-footer text-center">
+                                            <div class="mt-2">
+                                                <a class="btn btn--primary" href="rscfa.html">
+                                                    <span class="btn__text">
+                                                        <i class="icon-right-arrow-1"></i> See More </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="course-card">
+                            <div class="course-card__content">                           
+                                <div class="course-card__title text-center" data-lang-key="rscfa_tally_title"> RS-CFA with Tally Certification </div>
+                                <p data-lang-key="rscfa_tally_desc_short"></p>
+                            </div>
+                            <div class="card-footer text-center">
+                                <div class="mt-2"> <a class="btn btn--primary" href="rscfa-tally.html"> 
+                                        <span class="btn__text">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-card__content">                           
+                                <div class="course-card__title text-center" data-lang-key="tally_executive_title"> RKCL Certified Tally Executive </div>
+                                <p data-lang-key="tally_exec_desc_short"></p>
+                            </div>
+                            <div class="card-footer text-center">
+                                <div class="mt-2">
+                                    <a class="btn btn--primary" href="tally-executive.html">
+                                        <span class="btn__text">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-card__content">
+                                <div class="course-card__title text-center" data-lang-key="tally_pro_title"> TallyProfessional </div>
+                                <p data-lang-key="tally_pro_desc_short"></p>
+                            </div>
+                            <div class="card-footer text-center">
+                                <a class="btn btn--primary" href="tally-professional.html">
+                                    <span class="btn__text" data-lang-key="see_more">
+                                        <i class="icon-right-arrow-1"></i> See More </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+        <div class="tab-content" id="tab-communication-skills">
+            <div class="course-card">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="seb_title"> Spoken English (Basic) </div>
+                            <p data-lang-key="seb_desc"></p>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="spoken-english-basic.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="sea_title"> Spoken English (Advanced) </div>
+                            <p data-lang-key="sea_desc"></p>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="spoken-english-advanced.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="nav_personality_development"> Personality Development </div>
+                            <p data-lang-key="pd_desc"></p>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="personality-development.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="nav_foreign_languages"> Foreign Languages </div>
+                            <p data-lang-key="fl_desc"></p>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="foreign-languages.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="tab-content" id="tab-digital-marketing">
+            <div class="course-card">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="dmb_title"> Digital Marketing (Basic) </div>
+                            <p data-lang-key="dmb_desc"></p>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="dm-basic.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="dma_title"> Digital Marketing (Advanced) </div>
+                        <p data-lang-key="dma_desc"></p>
+                        <p></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="dm-advanced.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="tab-content" id="tab-graphic-designing">
+            <div class="course-card">
+                <div class="course-card__content">
+                    <div class="course-card__title text-center" data-lang-key="dtp_title"> Desktop Publishing (DTP) </div>
+                    <p data-lang-key="dtp_desc_short"></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="dtp.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="gdb_title"> Graphic Designing - Basic </div>
+                        <p data-lang-key="gdb_desc_short"></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="gd-basic.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="gda_title"> Graphic Designing – Advanced </div>
+                        <p data-lang-key="gda_desc_short"></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="gd-advanced.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+                <div class="tab-content" id="tab-web-development">
+                    <div class="course-card">
+                        <div class="course-card__content">
+                                        <div class="course-card__title text-center" data-lang-key="react_title"> Web Development using React </div>
+                                        <p data-lang-key="react_desc_short"></p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <a class="btn btn--primary" href="react-dev.html">
+                                <span class="btn__text" data-lang-key="see_more">
+                                    <i class="icon-right-arrow-1"></i> See More </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__content">
+                                <div class="course-card__title text-center" data-lang-key="php_title"> Web Development using PHP </div>
+                                <p data-lang-key="php_desc_short"></p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <a class="btn btn--primary" href="php-dev.html">
+                                <span class="btn__text" data-lang-key="see_more">
+                                    <i class="icon-right-arrow-1"></i> See More </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__content">
+                                <div class="course-card__title text-center" data-lang-key="python_adv_title"> Advanced Python Programming </div>
+                                <p data-lang-key="python_adv_desc_short"></p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <a class="btn btn--primary" href="php-dev.html">
+                                <span class="btn__text" data-lang-key="see_more">
+                                    <i class="icon-right-arrow-1"></i> See More </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="tab-office-skills">
+            <div class="course-card">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="excel_title"> Advanced Excel </div>
+                            <p></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="advanced-excel.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="mos_title"> Microsoft Office Specialist </div>
+                        <p></p>
+                </div>
+                <div class="card-footer text-center">
+                            <a class="btn btn--primary" href="mos.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        </div>
+                </div>
+            </div>
+    </section>
+    <div id="footer-placeholder"></div>
+    <script src="../js/script.js"></script>
+    <script src="../js/loader.js"></script>
+</body>

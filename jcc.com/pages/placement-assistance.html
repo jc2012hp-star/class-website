@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="placement_assistance_page_title">Placement Assistance - JCC</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="../css/header.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div id="registration-container" class="registration-container">
+        <form id="student-registration-form" class="registration-form">
+            <button type="button" id="close-reg-form-btn" class="close-btn">&times;</button>
+            <h3 data-lang-key="reg_form_title">Student Registration</h3>
+            <input type="text" name="name" placeholder="Name (नाम) *" required>
+            <input type="text" name="village" placeholder="Village/City (गाँव/शहर) *" required>
+            <input type="tel" name="phone" placeholder="Phone Number (फ़ोन नंबर) *" required>
+            <input type="email" name="email" placeholder="Email (ईमेल) *" required>
+            <input type="text" name="website_url" style="display:none;">
+            <select name="course" required>
+                <option value="" disabled selected data-lang-key="select_course">-- Select a Course -- *</option>
+                <optgroup label="Digital Literacy">
+                    <option value="RS-CIT" data-lang-key="nav_rscit">RS-CIT</option>
+                </optgroup> 
+                <optgroup label="Financial Accounting">
+                    <option value="RS-CFA" data-lang-key="nav_rscfa">RS-CFA</option>
+                    <option value="RS-CFA with Tally Certification" data-lang-key="nav_rscfa_tally">RS-CFA with Tally Certification</option>
+                    <option value="RKCL Certified Tally Executive" data-lang-key="nav_tally_executive">RKCL Certified Tally Executive</option>
+                    <option value="TallyProfessional" data-lang-key="tally_pro_title">TallyProfessional</option>
+                </optgroup>
+                <optgroup label="Communication Skills">
+                    <option value="Spoken English (Basic)" data-lang-key="nav_spoken_english_basic">Spoken English (Basic)</option>
+                    <option value="Spoken English (Advanced)" data-lang-key="nav_spoken_english_advanced">Spoken English (Advanced)</option>
+                    <option value="Personality Development" data-lang-key="nav_personality_development">Personality Development</option>
+                </optgroup>
+                <optgroup label="Digital Marketing">
+                    <option value="Digital Marketing (Basic)" data-lang-key="nav_dm_basic">Digital Marketing (Basic)</option>
+                    <option value="Digital Marketing (Advanced)" data-lang-key="nav_dm_advanced">Digital Marketing (Advanced)</option>
+                </optgroup>
+                <optgroup label="Graphic & Web Designing">
+                    <option value="DeskTop Publishing (DTP)" data-lang-key="nav_dtp">DeskTop Publishing (DTP)</option>
+                    <option value="Graphic Designing (Basic)" data-lang-key="nav_gd_basic">Graphic Designing (Basic)</option>
+                    <option value="Web Development using React" data-lang-key="react_title">Web Development using React</option>
+                </optgroup>
+                <optgroup label="Office Skills">
+                    <option value="Advanced Excel" data-lang-key="nav_advanced_excel">Advanced Excel</option>
+                    <option value="Microsoft Office Specialist" data-lang-key="nav_mos">Microsoft Office Specialist</option>
+                </optgroup>
+            </select>
+            <div class="captcha-container">
+                <span id="captcha-question"></span>
+                <input type="number" name="captcha" placeholder="Answer *" required>
+                <button type="button" id="refresh-captcha-btn">Refresh</button>
+            </div>
+            <button type="submit" class="btn btn--primary" data-lang-key="submit_reg">Submit Registration</button>
+        </form>
+        <div id="thank-you-message" class="thank-you-message">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 data-lang-key="thank_you_title">Thank You!</h3>
+            <p data-lang-key="thank_you_text">Your registration has been submitted successfully.</p>
+            <p data-lang-key="thank_you_contact">We will contact you shortly.</p>
+            <p class="correction-info" data-lang-key="thank_you_correction">For any corrections, please contact us.</p>
+            <p class="auto-close-text" data-lang-key="auto_close_text">This will close in a moment.</p>
+        </div>
+    </div>
+
+    <section class="course-details-section">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../Index.html" data-lang-key="nav_home"><i class="fas fa-home"></i> Home</a> / <a href="#" data-lang-key="nav_initiatives">Initiatives</a> / <span data-lang-key="nav_placement_assistance">Placement Assistance</span>
+            </div>
+
+            <div class="course-details-grid">
+                <div class="course-content-area">
+                <h1 class="course-main-title" data-lang-key="placement_assistance_full_title">Placement Assistance Program</h1>
+                <p data-lang-key="placement_assistance_p1">JCC provides comprehensive placement assistance to help students secure desirable employment opportunities after completing their courses. Our program focuses on career guidance, skill development, and connecting students with potential employers.</p>
+                <section class="course-info-section">
+                    <h2 data-lang-key="placement_process_title">Our Placement Process Includes:</h2>
+                    <ul>
+                        <li data-lang-key="placement_process_l1">Career Counseling: Guiding students to identify their strengths and career paths.</li>
+                        <li data-lang-key="placement_process_l2">Resume Building & Interview Preparation: Workshops to enhance employability skills.</li>
+                        <li data-lang-key="placement_process_l3">Industry Connections: Leveraging our network to find suitable job openings.</li>
+                        <li data-lang-key="placement_process_l4">Placement Drives: Organizing recruitment events with leading companies.</li>
+                    </ul>
+                </section>
+            </div>
+    
+            <div class="enroll-section">
+                <div class="enroll-icon">
+                    <i class="fas fa-user-plus"></i> 
+                </div>
+                <div class="enroll-text">
+                    <h3 data-lang-key="enroll_today">ENROLL TODAY</h3>
+                    <p data-lang-key="enroll_desc">To get placement assistance, enroll in one of our career-focused courses!</p>
+                </div>
+                <div class="enroll-button">
+                    <a href="../Index.html#open-reg-form-btn" class="btn btn--primary" data-lang-key="enroll_now">ENROLL NOW</a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="course-info-grid">
+        <div class="container">
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-search-dollar"></i></div>
+                <h3 data-lang-key="placement_card_opportunities">Opportunities</h3>
+                <p data-lang-key="placement_card_opportunities_desc">Access to a wide network of companies and job openings in various sectors.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-handshake"></i></div>
+                <h3 data-lang-key="placement_card_partners">Placement Partners</h3>
+                <p data-lang-key="placement_card_partners_desc">Collaborations with leading companies to provide diverse career options.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h3 data-lang-key="placement_card_training">Training & Workshops</h3>
+                <p data-lang-key="placement_card_training_desc">Specialized training for interviews, group discussions, and aptitude tests.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-user-tie"></i></div>
+                <h3 data-lang-key="placement_card_counselling">Career Counselling</h3>
+                <p data-lang-key="placement_card_counselling_desc">Personalized guidance to help you choose the right career path.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-file-alt"></i></div>
+                <h3 data-lang-key="placement_card_resume">Resume Building</h3>
+                <p data-lang-key="placement_card_resume_desc">Assistance in creating impactful resumes and cover letters.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-comments"></i></div>
+                <h3 data-lang-key="placement_card_interviews">Mock Interviews</h3>
+                <p data-lang-key="placement_card_interviews_desc">Practice interviews to boost confidence and refine communication skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/headerLoader.js"></script>
+   <script src="../js/footerLoader.js"></script>
+   <script src="../js/script.js"></script>
+</body>
+</html>

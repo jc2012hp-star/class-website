@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JCC</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script src="js/script.js"></script>
+    <script src="js/translate.js"></script>
+    <script src="js/headerloader.js"></script>
+    <script src="js/footerloader.js"></script>
+    <script src="js/loader.js"></script>
+</head>
+   
+<body>
+
+    <div id="welcome-popup" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close" id="close-popup">&times;</button>
+            <h2 data-lang-key="welcome_title">JCC में आपका स्वागत है!</h2>
+            <p data-lang-key="welcome_message">हमारे कौशल विकास कार्यक्रमों से अपने करियर को नई ऊंचाइयों पर ले जाएं।</p>
+            <a href="#skill-programs" class="btn btn--primary" id="explore-courses-btn" data-lang-key="explore_courses">पाठ्यक्रम देखें</a>
+        </div>
+    </div>
+
+
+
+    <div id="header-placeholder"></div>
+
+    <div class="image-slider">
+        <div class="slider-image">
+            <img src="images/carousel/1.png" alt="Slide 1">
+        </div>
+        <div class="slider-image">
+            <img src="images/carousel/2.png" alt="Slide 2">
+        </div>
+        <div class="slider-image">
+            <img src="images/carousel/3.png" alt="Slide 3">
+        </div>
+        <div class="slider-image">
+            <img src="images/carousel/4.png" alt="Slide 4">
+        </div>
+        <button id="prev-slide" class="slider-button prev-slide">❮</button>
+        <button id="next-slide" class="slider-button next-slide">❯</button>
+    </div>
+
+
+
+
+
+
+
+
+
+    <section class="skill-programs">
+        <div class="container">
+            <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2 class="mb-2" data-lang-key="skill_programs_title">Skill Development Programs</h2>
+                        <p data-lang-key="skill_programs_desc">RKCL provides best-in-class cutting edge job oriented courses across various skills like <br> Digital Literacy, Office Tools, Financial Accounting, Digital Marketing, Graphic Designing, Web Development & Spoken English</p>
+                    </div>
+                </div>
+            </div>
+                <div class="col-12">
+                    <div class="tabs-container">
+                        <ul class="tab-buttons clearfix">
+                            <li data-tab="#tab-digital-literacy" class="tab-button active">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_digital_literacy">Digital Literacy</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-financial-accounting" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_financial_accounting">Financial Accounting</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-communication-skills" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_communication_skills">Communication Skills</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-digital-marketing" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_digital_marketing">Digital Marketing</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-graphic-designing" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_graphic_designing">Graphic Designing</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-web-development" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_web_development">Web Development</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-office-skills" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="tab_office_skills">Office Skills</h3>
+                                </a>
+                            </li>
+                            <li data-tab="#tab-python-programming" class="tab-button">
+                                <a class="tab-link">
+                                    <h3 data-lang-key="nav_python">Python Programming</h3>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-content-wrapper">
+                        <div class="tab-content active" id="tab-digital-literacy">
+                            <div class="course-card">
+                                
+                                <div class="course-card__content">
+                                    <div class="course-card__carousel owl-theme owl-carousel owl-nav-style-one owl-loaded owl-drag">
+                                                <div class="course-card__title text-center" data-lang-key="rscit_title"> RS-CIT </div>
+                                                
+                                                <p data-lang-key="rscit_desc">This course shall appeal to following major target audiences: - <br> </p>
+                                                <ul>
+                                                    <li data-lang-key="rscit_l1">1) Students and Young Learners</li>
+                                                    <li data-lang-key="rscit_l2">2) Job Seekers and Professionals</li>
+                                                    <li data-lang-key="rscit_l3">3) Senior Citizens</li>
+                                                    <li data-lang-key="rscit_l4">4) Teachers and Educators</li>
+                                                    <li data-lang-key="rscit_l5">5) Homemakers</li>
+                                                    <li data-lang-key="rscit_l6">6) Small Business Owners</li>
+                                                </ul>
+                                                <p></p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="pages/rscit.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="tab-financial-accounting">
+                                                            <div class="course-card">
+                                                            <img src="Images/logos/rscfa_logo.png" alt="RS-CFA Logo" class="course-logo">
+                                                            <div class="course-card__content">
+                                                                            <div class="course-card__title text-center" data-lang-key="rscfa_title"> RS-CFA </div>                                                
+                                                                            <p></p>
+                                                                            <ul>
+                                                                                <li data-lang-key="rscfa_l1">1) Aspiring Accountants and Bookkeepers</li>
+                                                                                <li data-lang-key="rscfa_l2">2) Business Owners and Entrepreneurs</li>
+                                                                                <li data-lang-key="rscfa_l3">3) Students and Graduates</li>
+                                                                                <li data-lang-key="rscfa_l4">4) Junior Finance Professionals</li>
+                                                                                <li data-lang-key="rscfa_l5">5) Non-financial Managers</li>
+                                                                                <li data-lang-key="rscfa_l6">6) Freelancers and Independent Consultants</li>
+                                                                                <li data-lang-key="rscfa_l7">7) Self-employed Individuals</li>
+                                                                            </ul>
+                                                                            <p></p>
+                                                            </div>
+                                                            <div class="card-footer text-center">
+                                                                <a class="btn btn--primary" href="pages/rscfa.html">
+                                                                    <span class="btn__text" data-lang-key="see_more">
+                                                                        <i class="icon-right-arrow-1"></i> See More </span>
+                                                                </a>
+                                                            </div>
+                                                        </div>                            <div class="course-card">
+                                <img src="Images/logos/rscfa_tally_logo.png" alt="RS-CFA with Tally Certification Logo" class="course-logo">
+                                <div class="course-card__content">
+                                        <div class="course-card__title text-center" data-lang-key="rscfa_tally_title"> RS-CFA with Tally Certification </div>
+                                        <p></p>
+                                        <ul>
+                                            <li data-lang-key="rscfa_tally_l1">1) Aspiring Accountants and Bookkeepers</li>
+                                            <li data-lang-key="rscfa_tally_l2">2) Business Owners and Entrepreneurs</li>
+                                            <li data-lang-key="rscfa_tally_l3">3) Students and Graduates</li>
+                                            <li data-lang-key="rscfa_tally_l4">4) Junior Finance Professionals</li>
+                                            <li data-lang-key="rscfa_tally_l5">5) Non-financial Managers</li>
+                                            <li data-lang-key="rscfa_tally_l6">6) Freelancers and Independent Consultants</li>
+                                            <li data-lang-key="rscfa_tally_l7">7) Self-employed Individuals</li>
+                                        </ul>
+                                        <p></p>
+                                </div>
+                                <div class="card-footer text-center">                                    
+                                    <a class="btn btn--primary" href="pages/rscfa-tally.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="course-card">
+                                <img src="Images/logos/tally_executive_logo.png" alt="RKCL Certified Tally Executive Logo" class="course-logo">
+                                <div class="course-card__content">
+                                        <div class="course-card__title text-center" data-lang-key="tally_executive_title"> RKCL Certified Tally Executive </div>
+                                        <p></p>
+                                        <ul>
+                                            <li data-lang-key="tally_exec_l1">1) Students and Recent Graduates</li>
+                                            <li data-lang-key="tally_exec_l2">2) Aspiring Accountants</li>
+                                            <li data-lang-key="tally_exec_l3">3) Job Seekers in Entry-Level Finance Roles</li>
+                                            <li data-lang-key="tally_exec_l4">4) Entrepreneurs and Small Business Owners</li>
+                                            <li data-lang-key="tally_exec_l5">5) Freelancers and Self-Employed Professionals</li>
+                                            <li data-lang-key="tally_exec_l6">6) Non-financial Employees</li>
+                                            <li data-lang-key="tally_exec_l7">7) Homemakers and Individuals Managing Household Finances</li>
+                                            <li data-lang-key="tally_exec_l8">8) Career Changers</li>
+                                        </ul>
+                                        <p></p>
+                                </div>
+                                <div class="card-footer text-center">                                    
+                                    <a class="btn btn--primary" href="pages/tally-executive.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="course-card">
+                                <img src="Images/logos/tally_professional_logo.png" alt="TallyProfessional Logo" class="course-logo">
+                                <div class="course-card__content">
+                                        <div class="course-card__title text-center" data-lang-key="tally_pro_title"> TallyProfessional </div>
+                                        <p></p>
+                                        <ul>
+                                            <li data-lang-key="tally_pro_f1"><b>Expert Faculty:</b> Learn from a Tally Certified Trainer (TCT).</li>
+                                            <li data-lang-key="tally_pro_f2"><b>In-depth Curriculum:</b> Master advanced accounting, inventory, and taxation.</li>
+                                            <li data-lang-key="tally_pro_f3"><b>GST & TDS Compliance:</b> Get hands-on training in GST and TDS regulations.</li>
+                                            <li data-lang-key="tally_pro_f4"><b>Payroll Management:</b> Learn to process salaries and related compliance.</li>
+                                            <li data-lang-key="tally_pro_f5"><b>Official Certification:</b> Receive a Certificate of Merit to validate your skills.</li>
+                                            <li data-lang-key="tally_pro_f6"><b>Job-Oriented:</b> The course is designed to prepare you for accounting jobs.</li>
+                                        </ul>
+                                        <p></p>
+                                </div>                                
+                                <div class="card-footer text-center">                                    
+                                    <a class="btn btn--primary" href="pages/tally-professional.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+        <div class="tab-content" id="tab-communication-skills">
+            <div class="course-card">
+                <img src="Images/logos/spoken_english_basic_logo.png" alt="Spoken English Basic Logo" class="course-logo">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="seb_title"> Spoken English (Basic) </div>
+                            <p data-lang-key="seb_desc">Ideal for beginners to build a strong foundation in English communication.</p>
+                            <ul>
+                                <li data-lang-key="seb_l1">1) Students</li>
+                                <li data-lang-key="seb_l2">2) Job Aspirants</li>
+                                <li data-lang-key="seb_l3">3) Housewives</li>
+                                <li data-lang-key="seb_l4">4) Professionals</li>
+                            </ul>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="pages/spoken-english-basic.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="Images/logos/spoken_english_advanced_logo.png" alt="Spoken English Advanced Logo" class="course-logo">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="sea_title"> Spoken English (Advanced) </div>
+                            <p data-lang-key="sea_desc">For those who want to achieve fluency and confidence in professional environments.</p>
+                            <ul>
+                                <li data-lang-key="sea_l1">1) Corporate Professionals</li>
+                                <li data-lang-key="sea_l2">2) Public Speakers</li>
+                                <li data-lang-key="sea_l3">3) Team Leaders</li>
+                                <li data-lang-key="sea_l4">4) Individuals in client-facing roles</li>
+                            </ul>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="pages/spoken-english-advanced.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="Images/logos/personality_development_logo.png" alt="Personality Development Logo" class="course-logo">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="nav_personality_development"> Personality Development </div>
+                            <p data-lang-key="pd_desc">Enhance your self-confidence, body language, and interpersonal skills.</p>
+                            <ul>
+                                <li data-lang-key="pd_l1">1) Students & Job Aspirants</li>
+                                <li data-lang-key="pd_l2">2) Professionals & Team Leaders</li>
+                                <li data-lang-key="pd_l3">3) Anyone seeking self-improvement</li>
+                            </ul>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="pages/personality-development.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="Images/logos/foreign_languages_logo.png" alt="Foreign Languages Logo" class="course-logo">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="nav_foreign_languages"> Foreign Languages </div>
+                            <p data-lang-key="fl_desc">Learn popular languages like German, French, and Spanish.</p>
+                            <ul>
+                                <li data-lang-key="fl_l1">1) Students planning to study abroad</li>
+                                <li data-lang-key="fl_l2">2) Professionals with international clients</li>
+                                <li data-lang-key="fl_l3">3) Travel Enthusiasts</li>
+                            </ul>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="pages/foreign-languages.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <!-- Add more cards for Personality Development and Foreign Languages if needed -->
+        </div>
+        <div class="tab-content" id="tab-digital-marketing">
+            <div class="course-card">
+                <img src="Images/logos/dm_basic_logo.png" alt="Digital Marketing Basic Logo" class="course-logo">
+                <div class="course-card__content">
+                            <div class="course-card__title text-center" data-lang-key="dmb_title"> Digital Marketing (Basic) </div>
+                            <p data-lang-key="dmb_desc">This course is for beginners who want to understand the fundamentals of digital marketing.</p>
+                            <ul>
+                                <li data-lang-key="dmb_l1">1) Students and Graduates</li>
+                                <li data-lang-key="dmb_l2">2) Small Business Owners</li>
+                                <li data-lang-key="dmb_l3">3) Aspiring Marketers</li>
+                                <li data-lang-key="dmb_l4">4) Professionals looking for a career change</li>
+                            </ul>
+                </div>
+                <div class="card-footer text-center">
+                                    <a class="btn btn--primary" href="pages/dm-basic.html">
+                                        <span class="btn__text" data-lang-key="see_more">
+                                            <i class="icon-right-arrow-1"></i> See More </span>
+                                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="Images/logos/dm_advanced_logo.png" alt="Digital Marketing Advanced Logo" class="course-logo">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="dma_title"> Digital Marketing (Advanced) </div>
+                        <p data-lang-key="dma_desc">This course covers advanced strategies and tools for experienced marketers.</p>
+                        <ul>
+                            <li data-lang-key="dma_l1">1) Marketing Professionals</li>
+                            <li data-lang-key="dma_l2">2) Entrepreneurs</li>
+                            <li data-lang-key="dma_l3">3) SEO/SEM Specialists</li>
+                            <li data-lang-key="dma_l4">4) Social Media Managers</li>
+                            <li data-lang-key="dma_l5">5) Content Strategists</li>
+                        </ul>
+                        <p></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="pages/dm-advanced.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="tab-content" id="tab-graphic-designing">
+            <div class="course-card">
+                <img src="Images/logos/dtp_logo.png" alt="DTP Logo" class="course-logo">
+                <div class="course-card__content">
+                    <div class="course-card__carousel owl-theme owl-carousel owl-nav-style-one owl-loaded owl-drag">
+                                <div class="course-card__title text-center" data-lang-key="dtp_title"> Desktop Publishing (DTP) </div>
+                                <p></p>
+                                <ul>
+                                    <li data-lang-key="dtp_l1">1) Aspiring Graphic Designers</li>
+                                    <li data-lang-key="dtp_l2">2) Office and Administrative Professionals</li>
+                                    <li data-lang-key="dtp_l3">3) Small Business Owners and Entrepreneurs</li>
+                                    <li data-lang-key="dtp_l4">4) Freelancers and Self-employed Designers</li>
+                                    <li data-lang-key="dtp_l5">5) Teachers and Educators</li>
+                                    <li data-lang-key="dtp_l6">6) Students and Beginners in Design</li>
+                                    <li data-lang-key="dtp_l7">7) Marketing and Communication Professionals</li>
+                                    <li data-lang-key="dtp_l8">8) Event Planners and Organizers</li>
+                                </ul>
+                                <p></p>
+                    </div>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="pages/dtp.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="Images/logos/gd_basic_logo.png" alt="Graphic Designing Basic Logo" class="course-logo">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="gdb_title"> Graphic Designing - Basic </div>
+                        <p></p>
+                        <ul>
+                            <li data-lang-key="gdb_l1">1) Professional Graphic Designers</li>
+                            <li data-lang-key="gdb_l2">2) Freelance Designers</li>
+                            <li data-lang-key="gdb_l3">3) Marketing and Advertising Professionals</li>
+                            <li data-lang-key="gdb_l4">4) Illustrators and Visual Artists</li>
+                            <li data-lang-key="gdb_l5">5) Social Media Content Creators</li>
+                            <li data-lang-key="gdb_l6">6) Art Directors and Creative Leads</li>
+                            <li data-lang-key="gdb_l7">7) Animators and Motion Graphics Artists</li>
+                        </ul>
+                        <p></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="pages/gd-basic.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="Images/logos/gd_advanced_logo.png" alt="Graphic Designing Advanced Logo" class="course-logo">
+                <div class="course-card__content">
+                        <div class="course-card__title text-center" data-lang-key="gda_title"> Graphic Designing – Advanced </div>
+                        <p></p>
+                        <ul>
+                            <li data-lang-key="gda_l1">1) Professional Graphic Designers</li>
+                            <li data-lang-key="gda_l2">2) Freelance Designers</li>
+                            <li data-lang-key="gda_l3">3) UI/UX Designers</li>
+                            <li data-lang-key="gda_l4">4) Marketing and Advertising Professionals</li>
+                            <li data-lang-key="gda_l5">5) Product and Packaging Designers</li>
+                            <li data-lang-key="gda_l6">6) Illustrators and Visual Artists</li>
+                            <li data-lang-key="gda_l7">7) Social Media Content Creators</li>
+                            <li data-lang-key="gda_l8">8) Art Directors and Creative Leads</li>
+                            <li data-lang-key="gda_l9">9) Animators and Motion Graphics Artists</li>
+                        </ul>
+                        <p></p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn--primary" href="pages/gd-advanced.html">
+                        <span class="btn__text" data-lang-key="see_more">
+                            <i class="icon-right-arrow-1"></i> See More </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+                <div class="tab-content" id="tab-web-development">
+                    <div class="course-card">
+                        <img src="Images/logos/react_dev_logo.png" alt="React Development Logo" class="course-logo">
+                        <div class="course-card__content">
+                            <div class="course-card__carousel owl-theme owl-carousel owl-nav-style-one owl-loaded owl-drag">                                        
+                                        <div class="course-card__title text-center" data-lang-key="react_title"> Web Development using React </div>
+                                        <p data-lang-key="react_desc">Working with Text / images / box model / elements / table / transforms in CSS, creating backgrounds, Transitions and animations in CSS, adding a navigation bar etc.</p>
+                                        <p class="mb-1" data-lang-key="react_ideal">
+                                            <img src="//dcttgfnfq1ylb.cloudfront.net/rkclweb/images/courses/icon-4.png?Expires=1762661711&Signature=K4JQxCaKQ2Ddq6Ir6ImSJ566lybOm3~wcgHOF3otufO42QpBYO839lI-VOX1Yfj1ImMnF44u-rURJ9bk~TjOAO-lfuEM4mDFqW1M0Fm6-ihyRlhtXjqyJVcneDAcI4OE~H7Fx9zPgmgR18vudm0Q3~S6NXCw1HwxnDJJEKsvH8OoBBdOzYpf0G2CCh8VLUs9nR~BiTD~pMB91JpfiHCbIDln1zaL3UrljVw0-7sCpC5HqxUszC-iF-5CoYTO5iS5iYMIKAZcZemAb5a7GbppMHp99rXzhNbh547BQNE--INPSnbNsQZA__&Key-Pair-Id=K3DKH97RKCPVDZ" loading="lazy">
+                                            <b>Course is ideal for</b> aspiring web developers, students pursuing degrees / diplomas in IT / Computer science, designers, freelancers, individuals looking to become front end React JS developer etc.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer text-center">                            
+                            <a class="btn btn--primary" href="pages/react-dev.html">
+                                <span class="btn__text" data-lang-key="see_more">
+                                    <i class="icon-right-arrow-1"></i> See More </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <img src="Images/logos/php_dev_logo.png" alt="PHP Development Logo" class="course-logo">
+                        <div class="course-card__content">
+                                <div class="course-card__title text-center" data-lang-key="php_title"> Web Development using PHP </div>
+                                <p></p>
+                                <ul>
+                                    <li data-lang-key="php_l1">1) Beginner Programmers</li>
+                                    <li data-lang-key="php_l2">2) Students</li>
+                                    <li data-lang-key="php_l3">3) Aspiring Data Scientists</li>
+                                    <li data-lang-key="php_l4">4) Professionals in Non-technical Fields</li>
+                                    <li data-lang-key="php_l5">5) IT Professionals</li>
+                                    <li data-lang-key="php_l6">6) Freelancers and Entrepreneurs</li>
+                                    <li data-lang-key="php_l7">7) Teachers and Educators</li>
+                                    <li data-lang-key="php_l8">8) Researchers and Academics</li>
+                                </ul>
+                                <p></p>
+                        </div>
+                        <div class="card-footer text-center">                    
+                            <a class="btn btn--primary" href="pages/php-dev.html">
+                                <span class="btn__text" data-lang-key="see_more">
+                                    <i class="icon-right-arrow-1"></i> See More </span>
+                            </a>
+                        </div>
+                    </div>
+                                                </div>
+                                    <div class="tab-content" id="tab-office-skills">
+                                <div class="course-card">
+                                    <img src="Images/logos/advanced_excel_logo.png" alt="Advanced Excel Logo" class="course-logo">
+                                    <div class="course-card__content">                           
+                                                <div class="course-card__title text-center" data-lang-key="excel_title"> Advanced Excel </div>
+                                                <p></p>
+                                                <ul>
+                                                    <li data-lang-key="excel_l1">1) Students and Recent Graduates</li>
+                                                    <li data-lang-key="excel_l2">2) Office Administrators and Assistants</li>
+                                                    <li data-lang-key="excel_l3">3) Financial Analysts and Accountants</li>
+                                                    <li data-lang-key="excel_l4">4) Marketing and Sales Professionals</li>
+                                                    <li data-lang-key="excel_l5">5) Project Managers</li>
+                                                    <li data-lang-key="excel_l6">6) Data Analysts</li>
+                                                    <li data-lang-key="excel_l7">7) Small Business Owners</li>
+                                                </ul>
+                                                <p></p>
+                                    </div>
+                                    <div class="card-footer text-center">
+                                        <a class="btn btn--primary" href="pages/advanced-excel.html">
+                                            <span class="btn__text" data-lang-key="see_more">
+                                                <i class="icon-right-arrow-1"></i> See More </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="course-card">
+                                    <img src="Images/logos/mos_logo.png" alt="Microsoft Office Specialist Logo" class="course-logo">
+                                    <div class="course-card__content">
+                                            <div class="course-card__title text-center" data-lang-key="mos_title"> Microsoft Office Specialist </div>
+                                            <p></p>
+                                            <ul>
+                                                <li data-lang-key="mos_l1">1) Students</li>
+                                                <li data-lang-key="mos_l2">2) Job Seekers</li>
+                                                <li data-lang-key="mos_l3">3) Administrative Professionals</li>
+                                                <li data-lang-key="mos_l4">4) Business Professionals</li>
+                                                <li data-lang-key="mos_l5">5) Educators and Trainers</li>
+                                                <li data-lang-key="mos_l6">6) IT Professionals</li>
+                                                <li data-lang-key="mos_l7">7) Freelancers</li>
+                                            </ul>
+                                            <p></p>
+                                    </div>
+                                    <div class="card-footer text-center">                            <a class="btn btn--primary" href="pages/mos.html">
+                                            <span class="btn__text" data-lang-key="see_more">
+                                                <i class="icon-right-arrow-1"></i> See More </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                    <div class="tab-content" id="tab-python-programming">
+                                                        <div class="course-card">
+                                                            <img src="Images/logos/python_basic_logo.png" alt="Python Basic Logo" class="course-logo">
+                                                            <div class="course-card__content">
+                                                                <div class="course-card__title text-center" data-lang-key="nav_python_basic"> Python Programming (Basic) </div>
+                                                                <p data-lang-key="python_basic_p1">This course is for beginners who want to learn the fundamentals of Python programming. It covers key concepts like syntax, data types, control flow, and functions.</p>
+                                                                <ul>
+                                                                    <li data-lang-key="py_basic_l1">1) Beginner Programmers</li>
+                                                                    <li data-lang-key="py_basic_l2">2) Students</li>
+                                                                    <li data-lang-key="py_basic_l3">3) Aspiring Data Scientists</li>
+                                                                    <li data-lang-key="py_basic_l4">4) Professionals in Non-technical Fields</li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="card-footer text-center">                            
+                                                                <a class="btn btn--primary" href="pages/python-basic.html">
+                                                                    <span class="btn__text" data-lang-key="see_more">
+                                                                        <i class="icon-right-arrow-1"></i> See More </span>
+                                                                </a>
+                                                            </div>
+                                                        </div>
+                                                        <div class="course-card">
+                                                            <img src="Images/logos/python_advanced_logo.png" alt="Python Advanced Logo" class="course-logo">
+                                                            <div class="course-card__content">
+                                                                    <div class="course-card__title text-center" data-lang-key="python_adv_title"> Advanced Python Programming </div>
+                                                                    <p></p>
+                                                                    <ul>
+                                                                        <li data-lang-key="py_adv_l1">1) Intermediate Python Programmers</li>
+                                                                        <li data-lang-key="py_adv_l2">2) Software Developers</li>
+                                                                        <li data-lang-key="py_adv_l3">3) Data Scientists and Machine Learning Engineers</li>
+                                                                        <li data-lang-key="py_adv_l4">4) Back-End Web Developers</li>
+                                                                        <li data-lang-key="py_adv_l5">5) Automation and DevOps Engineers</li>
+                                                                        <li data-lang-key="py_adv_l6">6) Research and Academic Professionals</li>
+                                                                        <li data-lang-key="py_adv_l7">7) Financial Analysts and Quants</li>
+                                                                        <li data-lang-key="py_adv_l8">8) Game Developers</li>
+                                                                        <li data-lang-key="py_adv_l9">9) Cloud Computing and AI/ML Developers</li>
+                                                                        <li data-lang-key="py_adv_l10">10) System Architects and Technical Leads</li>
+                                                                    </ul>
+                                                                    <p></p>
+                                                            </div>
+                                                            <div class="card-footer text-center">                            
+                                                                <a class="btn btn--primary" href="pages/python-advanced.html">
+                                                                    <span class="btn__text" data-lang-key="see_more">
+                                                                        <i class="icon-right-arrow-1"></i> See More </span>
+                                                                </a>
+                                                            </div>
+                                                        </div>
+                                                    </div>                    </div>
+                </div>
+    </section>
+
+    <!-- ==========================================================================
+       Why Choose Us Section
+       ========================================================================== -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-lang-key="why_choose_us_title">Why Choose JCC?</h2>
+                <p data-lang-key="why_choose_us_desc">Discover the advantages of learning with us.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3 data-lang-key="feature_expert_faculty">Expert Faculty</h3>
+                    <p data-lang-key="feature_expert_faculty_desc">Learn from certified and experienced instructors who are experts in their fields.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 data-lang-key="feature_practical_training">Practical Training</h3>
+                    <p data-lang-key="feature_practical_training_desc">We focus on hands-on, practical learning to prepare you for real-world jobs.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h3 data-lang-key="feature_placement_assistance">Placement Assistance</h3>
+                    <p data-lang-key="feature_placement_assistance_desc">Our dedicated team provides placement support to help you start your career.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 data-lang-key="feature_certification">Valuable Certification</h3>
+                    <p data-lang-key="feature_certification_desc">Gain industry-recognized certifications that add value to your resume.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       Testimonials Section
+       ========================================================================== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-lang-key="testimonials_title">What Our Students Say</h2>
+            </div>
+            <div class="testimonial-carousel-container">
+                <div class="testimonial-carousel">
+                    <!-- Testimonials will be dynamically loaded here -->
+                </div>
+                <button id="prev-testimonial" class="slider-button prev-slide">❮</button>
+                <button id="next-testimonial" class="slider-button next-slide">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       Owner/Director Profile Section
+       ========================================================================== -->
+    <section class="owner-profile">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-lang-key="owner_profile_title">Meet Our Director</h2>
+            </div>
+            <div class="owner-card">
+                <div class="owner-info">
+                    <img src="sir.png" alt="Director's Photo" class="owner-photo">
+                    <h3 class="owner-name" data-lang-key="owner_name">Mr. Hemant Parihar</h3>
+                    <p class="owner-title" data-lang-key="owner_designation">Founder & Director, JCC</p>
+                    <div class="owner-social">
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="owner-details">
+                    <p class="owner-description" data-lang-key="owner_bio">
+                        Mr. Hemant Parihar is the visionary behind JCC, dedicated to empowering students with quality education and practical skills. With a profound passion for learning and development, he has guided countless individuals towards successful careers since 2020. His commitment to excellence and innovation forms the cornerstone of JCC's mission.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    
+
+
+
+    <div id="footer-placeholder"></div>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+[
+    {
+        "name": "Sunita Sharma",
+        "course": "RS-CIT",
+        "text": "JCC has been a life-changing experience for me. The practical training and expert faculty helped me build a strong foundation for my career.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Arun Gupta",
+        "course": "RS-CFA",
+        "text": "The RS-CFA course at JCC is excellent. I learned a lot about financial accounting and the teachers were very supportive.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Priya Singh",
+        "course": "RS-CFA with Tally Certification",
+        "text": "I am very happy with the RS-CFA with Tally certification course. It has given me the confidence to start my own business.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Ravi Kumar",
+        "course": "TallyProfessional",
+        "text": "The TallyProfessional course is a must for anyone who wants to pursue a career in accounting. The faculty is very knowledgeable and experienced.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Kavita Meena",
+        "course": "RKCL Certified Tally Executive",
+        "text": "I am very grateful to JCC for providing such a wonderful course. The RKCL Certified Tally Executive course has helped me get a good job.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Amit Kumar",
+        "course": "Spoken English (Basic)",
+        "text": "My confidence in speaking English has improved drastically. The classes are very interactive and fun.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Sneha Sharma",
+        "course": "Spoken English (Advanced)",
+        "text": "The Spoken English (Advanced) course is perfect for those who want to take their English communication skills to the next level.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Vikas Singh",
+        "course": "Personality Development",
+        "text": "The Personality Development course at JCC has helped me become a more confident and self-aware person. I would highly recommend it to everyone.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Anjali Sharma",
+        "course": "Foreign Languages",
+        "text": "I am learning French at JCC and it has been a great experience. The teacher is very patient and knowledgeable.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Deepak Kumar",
+        "course": "Digital Marketing (Basic)",
+        "text": "The Digital Marketing (Basic) course is a great starting point for anyone who wants to learn about digital marketing. The course is very well-structured and easy to understand.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Pooja Gupta",
+        "course": "Digital Marketing (Advanced)",
+        "text": "The Digital Marketing (Advanced) course is for those who want to become an expert in digital marketing. The course covers all the latest trends and techniques in digital marketing.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Rahul Verma",
+        "course": "DeskTop Publishing (DTP)",
+        "text": "The DTP course at JCC is very comprehensive. I learned everything from basic design principles to advanced printing techniques.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Riya Sharma",
+        "course": "Graphic Designing (Basic)",
+        "text": "The Graphic Designing (Basic) course is a great introduction to the world of graphic design. I learned a lot about color theory, typography, and layout design.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Rohan Singh",
+        "course": "Python Programming (Basic)",
+        "text": "The Python Programming (Basic) course is a great way to learn Python. The course is very hands-on and I was able to build my own projects by the end of the course.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Shreya Gupta",
+        "course": "Python Programming (Advanced)",
+        "text": "The Python Programming (Advanced) course is for those who want to become an expert in Python. The course covers advanced topics like data science, machine learning, and web development.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Mohit Kumar",
+        "course": "Advanced Excel",
+        "text": "The Advanced Excel course at JCC is a must for anyone who works with data. I learned a lot about advanced formulas, functions, and charts.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Geeta Sharma",
+        "course": "Microsoft Office Specialist",
+        "text": "The Microsoft Office Specialist course has helped me become more efficient and productive at work. I would highly recommend it to everyone.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Suresh Kumar",
+        "course": "BSTC",
+        "text": "The BSTC course at JCC is the best in the city. The faculty is very experienced and they provide excellent guidance to the students.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    },
+    {
+        "name": "Manish Sharma",
+        "course": "Steno (Hindi)",
+        "text": "I am very happy with the Steno (Hindi) course at JCC. The teacher is very patient and he has helped me improve my speed and accuracy.",
+        "image": "https://via.placeholder.com/150",
+        "social": {
+            "facebook": "#",
+            "linkedin": "#",
+            "twitter": "#"
+        }
+    }
+]

@@ -1,0 +1,2046 @@
+
+:root { 
+  --primary-color: #007bff; 
+  --primary-color-dark: #0056b3; 
+  --text-color: #333; 
+  --text-color-light: #666; 
+  --background-color: #f4f4f4; 
+  --surface-color: #fff; 
+  --border-color: #ddd; 
+  --border-color-light: #ccc; 
+  --hover-color: #e9ecef; 
+  --font-family: Arial, sans-serif; 
+  --border-radius: 5px; 
+  --header-height: 110px; /* Changed from 90px to make the logo and header bigger */ 
+}
+
+/* ==========================================================================
+   1. Global Styles & Variables
+   ========================================================================== */
+
+/* CSS Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+
+
+.top-bar .dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.top-bar .dropdown > a {
+    display: block;
+    padding: 5px 0;
+    text-decoration: none;
+    color: var(--text-color-light);
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.top-bar .dropdown > a:hover {
+    color: var(--primary-color);
+}
+
+.top-bar .dropdown ul {
+    display: none;
+    position: absolute;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    min-width: 120px;
+    z-index: 1201;
+    list-style: none;
+    padding: 5px 0;
+    margin: 0;
+}
+
+.top-bar .dropdown ul li a {
+    padding: 8px 15px;
+    text-decoration: none;
+    color: var(--text-color);
+    display: block;
+}
+
+.top-bar .dropdown ul li a:hover {
+    background-color: var(--hover-color);
+}
+
+.top-bar .dropdown:hover ul {
+    display: block;
+}
+
+.top-bar-contact-btn {
+    text-decoration: none;
+    color: var(--text-color-light);
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.3s ease;
+}
+
+.top-bar-contact-btn:hover {
+    color: var(--primary-color);
+}
+
+/* Language Switcher in Top Bar */
+.top-bar .language-switcher-container {
+    flex-shrink: 0;
+    margin-left: 20px; /* Space from other top bar items */
+}
+
+
+.main-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    gap: 20px;
+    background-color: var(--surface-color);
+}
+
+.nav-and-register {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between nav and register button */
+}
+
+/* Ensure main nav fills available space */
+#main-nav {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.logo img {
+    height: 70px; /* Adjust logo height for the main header row */
+}
+
+/* Removed .search-container and related styles */
+/* Removed .header-top-right as its contents moved or are no longer needed here */
+
+
+
+
+
+/* ==========================================================================
+   5. Carousel
+   ========================================================================== */
+
+.carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.carousel-item img {
+    width: 100%;
+    display: block;
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.carousel-control.prev {
+    left: 10px;
+}
+
+.carousel-control.next {
+    right: 10px;
+}
+
+/* New Image Slider Styles */
+.image-slider {
+    position: relative;
+    width: 100%;
+    max-width: 100%; /* Adjust as needed */
+    margin: 20px auto; /* Center the slider with some margin */
+    overflow: hidden;
+    border-radius: 8px; /* Optional: subtle rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.image-slider .slider-image {
+    display: none; /* Hide all slides by default */
+    width: 100%;
+    transition: opacity 1s ease-in-out; /* Smooth transition for fading */
+}
+
+.image-slider .slider-image.active {
+    display: block; /* Show the active slide */
+    opacity: 1;
+}
+
+.image-slider img {
+    width: 100%;
+    height: auto;
+    display: block; /* Remove extra space below image */
+}
+
+/* Slider Navigation Buttons */
+.slider-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+    opacity: 0;
+    transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.image-slider:hover .slider-button,
+.testimonial-carousel-container:hover .slider-button {
+    opacity: 1;
+}
+
+.slider-button.prev-slide {
+    left: 15px;
+}
+
+.slider-button.next-slide {
+    right: 15px;
+}
+
+.slider-button:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================================
+   Promotion Section
+   ========================================================================== */
+.promotion {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px 0;
+}
+
+.promotion h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: var(--surface-color);
+}
+
+.promotion p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.promotion .btn {
+    background: var(--surface-color);
+    color: var(--primary-color);
+    font-weight: bold;
+    box-shadow: none;
+}
+.promotion .btn:hover {
+    background: var(--hover-color);
+    color: var(--primary-color-dark);
+}
+
+/* ==========================================================================
+   6. Skill Programs Section
+   ========================================================================== */
+.skill-programs {
+    padding: 80px 0; /* Increased vertical padding for more breathing room */
+    background-color: #f8f9fa; /* A slightly off-white background for modern feel */
+    border-top: 1px solid #e9ecef; /* Slightly softer border color */
+    border-bottom: 1px solid #e9ecef; /* Slightly softer border color */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* Subtle shadow for depth */
+    margin-bottom: 40px; /* Add some space below the section */
+}
+
+
+
+.container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px; /* Increased bottom margin */
+}
+
+.section-title h2 {
+    font-size: 3.8em; /* Made main heading larger for more impact */
+    margin-bottom: 20px; /* Adjusted margin */
+    color: #212529; /* Even darker color for stronger presence */
+    font-weight: 700;
+    letter-spacing: 1px; /* Added letter spacing for a refined look */
+}
+
+.section-title p {
+    color: #495057; /* Slightly darker text color for better contrast */
+    font-size: 1.2em; /* Increased font size for better readability */
+    line-height: 1.7; /* Slightly increased line height for better flow */
+    max-width: 850px; /* Slightly wider for longer descriptions */
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px; /* Added margin to separate from tabs */
+}
+
+/* Responsive Section Title */
+@media (max-width: 768px) {
+    .section-title h2 {
+        font-size: 2.8em;
+        /* Reduce heading size on mobile */
+    }
+}
+
+/* ==========================================================================
+   6.1. Tabs
+   ========================================================================== */
+
+.tabs-container .tab-buttons {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.tab-button {
+    margin: 5px;
+}
+
+.tab-link {
+    display: block;
+    padding: 12px 25px;
+    background: var(--hover-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+.tab-button.active .tab-link,
+.tab-link:hover {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+ 
+.tab-link h3 {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+
+
+
+/* ==========================================================================
+   Course Navigation
+   ========================================================================== */
+
+.course-nav {
+    background-color: #34495e;
+    padding: 10px 0;
+    position: sticky;
+    top: var(--header-height); /* Stick below the main header */
+    z-index: 1000;
+    /* Below main header, above content */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.course-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.course-nav ul li a {
+    display: block;
+    padding: 10px 15px;
+    color: var(--surface-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s;
+}
+
+.course-nav ul li a:hover {
+    background-color: var(--primary-color);
+}
+
+/* ==========================================================================
+   Course Info Sections
+   ========================================================================== */
+
+.course-info-section {
+    background-color: var(--surface-color);
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    scroll-margin-top: 180px;
+    /* Offset for both sticky headers */
+}
+
+.course-info-section h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.tab-content-wrapper .tab-content {
+    display: none;
+}
+
+.tab-content-wrapper .tab-content.active {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch; /* Ensure items have same height */
+    gap: 20px;
+}
+
+/* ==========================================================================
+   Course Page - New Layout
+   ========================================================================== */
+
+.breadcrumb {
+    margin-bottom: 20px;
+    font-size: 0.9em;
+    color: var(--text-color-light);
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.course-content-area {
+    background-color: var(--surface-color);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    margin-bottom: 30px;
+}
+
+.course-main-title {
+    font-size: 2.2em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.course-content-area p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+.course-details-section .enroll-button {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.enroll-section {
+    display: flex;
+    align-items: center;
+    background-color: #e9f4ff;
+    /* Light blue background */
+    padding: 25px;
+    border-radius: var(--border-radius);
+    border-left: 5px solid var(--primary-color);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.enroll-icon {
+    font-size: 2.5em;
+    color: var(--primary-color);
+}
+
+.enroll-text {
+    flex-grow: 1;
+}
+
+.enroll-text h3 {
+    margin: 0 0 5px 0;
+    color: var(--text-color);
+}
+
+.enroll-text p {
+    margin: 0;
+    color: var(--text-color-light);
+}
+
+/* ==========================================================================
+   Course Info Grid (for rscit.html)
+   ========================================================================== */
+
+.course-info-grid {
+    padding: 40px 0;
+}
+
+.course-info-grid .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.info-card {
+    background-color: var(--surface-color);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--primary-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.info-card:hover { 
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    background-color: #f8f9fa;
+    /* Subtle background color change on hover */
+}
+
+.info-card-icon {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    transition: transform 0.3s ease; /* Add transition for smooth animation */
+}
+
+.info-card:hover .info-card-icon {
+    transform: scale(1.2);
+    /* Scale up the icon on hover */
+}
+
+.info-card h3 {
+    font-size: 1.25em;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: var(--text-color-light);
+    line-height: 1.6;
+}
+/* ==========================================================================
+   6.2. Course Cards
+   ========================================================================== */
+
+.course-card {
+    background: var(--surface-color);
+    border: 1px solid #e9ecef;
+    /* Lighter border */
+    border-left: 4px solid var(--primary-color); /* Accent border */
+    padding: 25px;
+    border-radius: 10px; /* Slightly more rounded corners */
+    flex-basis: 360px;
+    /* Suggest a width */
+    flex-grow: 1;
+    /* Allow cards to grow */
+    display: flex;
+    flex-direction: column;
+    /* Stack content vertically */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+    /* Softer shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    /* Add transition for smooth effect */
+}
+
+.course-card:hover {
+    transform: translateY(-12px);
+    /* Lift the card up more on hover */
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    /* Enhance shadow on hover */
+    border-left-color: var(--primary-color-dark);
+}
+
+.course-card__content {
+    flex-grow: 1;
+    /* Ensures content area takes up available space */
+}
+
+.course-card__content p {
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.course-card__content ul {
+    list-style-position: inside;
+    padding-left: 5px;
+    /* Indent list items slightly */
+    list-style-type: none;
+    /* Remove default bullets */
+}
+
+.course-card__content li {
+    margin-bottom: 8px;
+    color: var(--text-color-light);
+    /* Slightly lighter text for list items */
+    font-weight: bold;
+    position: relative;
+    padding-left: 20px;
+    /* Space for the custom icon */
+}
+
+.course-card__content li::before {
+    content: '✓';
+    /* Custom checkmark icon */
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: 900;
+}
+
+.course-card__title {
+    font-size: 1.3em;
+    font-weight: 700; /* Bolder title */
+    margin-bottom: 15px;
+    text-align: center;
+    color: #34495e; /* Darker, more professional title color */
+}
+
+.course-logo {
+    display: none !important; /* Hides the course logos */
+    position: absolute;
+    top: 15px; /* Adjust as needed */
+    right: 15px; /* Adjust as needed */
+    width: 50px; /* Example size */
+    height: 50px; /* Example size */
+    object-fit: contain; /* Ensure logo fits without cropping */
+    border-radius: 5px; /* Optional: subtle rounding */
+    background-color: rgba(255, 255, 255, 0.8); /* Optional: slight background for visibility */
+    padding: 5px; /* Optional: padding around the logo */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Optional: subtle shadow */
+    z-index: 1; /* Ensure it's above other card content */
+}
+
+.card-footer {
+    text-align: center;
+    margin-top: auto;
+    /* Push button to the bottom of the card */
+    padding-top: 20px;
+    /* Add some space above the button */
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    /* Larger button padding */
+    background: linear-gradient(45deg, var(--primary-color), var(--primary-color-dark));
+    /* Gradient background */
+    color: var(--surface-color);
+    text-decoration: none;
+    border-radius: 50px;
+    /* Pill-shaped button */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3); /* Button shadow */
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4);
+}
+ 
+.btn .btn__text {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.indexbanner img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ==========================================================================
+   7. Third-Party Overrides (e.g., Owl Carousel)
+   ========================================================================== */
+
+/* Hide owl navigation as it's disabled */
+.owl-nav.disabled, .owl-dots.disabled {
+    display: none;
+}
+
+/* ==========================================================================
+   8. Utility Classes
+   ========================================================================== */
+
+a[href=""], a:not([href]) {
+    cursor: pointer;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+.mb-1 {
+    margin-bottom: 1rem;
+}
+
+.mb-2 {
+    margin-bottom: 2rem;
+}
+
+/* ==========================================================================
+   9. Responsive Design (Media Queries)
+   ========================================================================== */
+
+.hamburger {
+    display: none;
+    /* Hide by default on desktop */
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    order: 3;
+    /* Order in flex layout */
+    margin-left: 15px;
+}
+
+.logo img {
+    height: calc(var(--header-height) - 20px);
+    /* Match header padding */
+}
+
+/* --- For Tablets and smaller devices --- */
+@media (max-width: 1200px) {
+    :root {
+        --header-height: auto; /* Allow header height to be determined by content */
+    }
+    header {
+        min-height: auto; /* Reset min-height for responsiveness */
+    }
+
+    .header-top, .header-bottom {
+        padding: 10px 20px; /* Adjust padding for smaller screens */
+    }
+
+    .header-top {
+        flex-wrap: wrap; /* Allow items in top row to wrap */
+        justify-content: space-between;
+    }
+
+    .logo {
+        order: 1; /* Logo first */
+    }
+
+    .hamburger {
+        display: block; /* Show hamburger */
+        order: 3; /* After header-top-right */
+        margin-left: auto; /* Push to the right */
+    }
+    
+    .header-top-right {
+        order: 2; /* After logo, before hamburger */
+        flex-grow: 1; /* Allow it to take space */
+        justify-content: flex-end; /* Align its content to the right */
+        gap: 10px; /* Reduce gap */
+    }
+
+    .nav-button {
+        padding: 8px 15px; /* Adjust padding for smaller screens */
+        font-size: 14px; /* Adjust font size for smaller screens */
+    }
+
+    .header-bottom {
+        flex-basis: 100%; /* Take full width */
+        order: 4; /* Below header-top */
+        padding: 0; /* Remove padding, nav will handle it */
+    }
+
+    /* nav {
+        width: 100%;
+        max-height: calc(100vh - var(--header-height)); 
+        display: none; 
+        background-color: var(--surface-color); 
+        box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+        border-top: 1px solid var(--border-color);
+        position: absolute;
+        top: 100%; 
+        left: 0;
+        right: 0;
+        z-index: 1099; 
+        overflow-y: auto; 
+    }
+
+    nav.active {
+        display: block; 
+    } */
+
+    nav ul {
+        flex-direction: column; /* Stack nav items vertically */
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    nav ul li a {
+        padding: 15px 20px; /* Adjust padding for stacked items */
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    nav ul ul {
+        position: static;
+        border: none;
+        box-shadow: none;
+        display: none;
+        padding-left: 20px;
+        background-color: #e9ecef;
+    }
+
+    nav ul ul ul {
+        position: static;
+        padding-left: 15px;
+    }
+
+    nav ul ul.submenu-active {
+        display: block;
+    }
+
+    .logo img {
+        height: 50px; /* Adjust logo size for tablet */
+    }
+
+    .search-container {
+        /* No specific order needed here as it's within header-top-right */
+        padding: 6px 10px;
+        font-size: 0.9em;
+    }
+
+    .language-switcher-container {
+        /* No specific margin or order needed here as it's within header-top-right with gap */
+        margin-left: 0;
+    }
+
+    /* Keep contact us button styling */
+    .contact-us-btn a {
+        padding: 15px 20px;
+        border-bottom: 1px solid var(--border-color);
+    }
+}
+
+/* --- For Mobile Phones --- */
+@media (max-width: 768px) {
+    .header-top, .header-bottom {
+        padding: 8px 15px; /* Further reduce padding for mobile */
+    }
+    
+    .logo img {
+        height: 40px; /* Further reduce logo size */
+    }
+    
+    .header-top-right {
+        gap: 8px; /* Reduce gap further */
+        flex-wrap: wrap; /* Allow items to wrap within top right if needed */
+        justify-content: flex-end;
+    }
+
+    .search-container {
+        display: none; /* Hide search container on small mobile */
+    }
+
+    .language-switcher-container {
+        order: 1; /* Place language switcher first in header-top-right */
+        flex-basis: auto;
+    }
+
+    .nav-button {
+        order: 2; /* Place register button second */
+        padding: 6px 12px; /* Smaller padding */
+        font-size: 13px; /* Smaller font */
+    }
+    
+    .hamburger {
+        margin-left: 10px;
+        order: 3;
+    }
+
+    h1, .course-main-title { font-size: 1.6em; }
+    h2, .section-title h2 { font-size: 1.6em; }
+    h3, .course-card__title { font-size: 1.2em; }
+}
+
+    /* --- For larger screens, ensure consistent card height --- */
+
+/* --- For Desktop hover effect --- */
+@media (min-width: 1200.1px) {
+    nav ul li:hover > ul {
+        display: block;
+    }
+}
+
+.registration-container {
+    display: none;
+    position: fixed; /* Fix it to the viewport */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dim background */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Changed from center to allow scrolling from the top */
+    z-index: 1000; /* Ensure it's above other content */
+    opacity: 0; /* Start hidden for transition */
+    visibility: hidden; /* Start hidden for accessibility/layout */
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    overflow-y: auto; /* Allow vertical scrolling */
+    padding: 5vh 0; /* Add some padding at the top and bottom */
+}
+
+.registration-container.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.registration-form, .thank-you-message {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    transform: translateY(20px); /* Start slightly below for animation */
+    transition: transform 0.3s ease-in-out;
+}
+
+.registration-container.active .registration-form,
+.registration-container.active .thank-you-message {
+    transform: translateY(0); /* Animate to original position */
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #888;
+}
+
+.close-btn:hover {
+    color: #333;
+}
+
+.registration-form h3, .thank-you-message h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="tel"],
+.registration-form input[type="email"],
+.registration-form input[type="number"],
+.registration-form select {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    font-size: 1em;
+}
+
+.captcha-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.captcha-container span {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.captcha-container button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.captcha-container button:hover {
+    background-color: #5a6268;
+}
+
+.thank-you-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.thank-you-message .success-icon {
+    font-size: 3em;
+    color: #28a745; /* Green for success */
+    margin-bottom: 15px;
+}
+
+.thank-you-message h3 {
+    color: #28a745;
+}
+
+.thank-you-message p {
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.thank-you-message .correction-info {
+    font-size: 0.9em;
+    color: var(--text-color-light);
+}
+
+.thank-you-message .auto-close-text {
+    font-size: 0.8em;
+    color: #999;
+}
+
+.registration-container.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+.registration-form, .thank-you-message {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    transform: translateY(20px); /* Start slightly below for animation */
+    transition: transform 0.3s ease-in-out;
+}
+
+.registration-container.active .registration-form,
+.registration-container.active .thank-you-message {
+    transform: translateY(0); /* Animate to original position */
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #888;
+}
+
+.close-btn:hover {
+    color: #333;
+}
+
+.registration-form h3, .thank-you-message h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="tel"],
+.registration-form input[type="email"],
+.registration-form input[type="number"],
+.registration-form select {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    font-size: 1em;
+}
+
+.captcha-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.captcha-container span {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.captcha-container button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.captcha-container button:hover {
+    background-color: #5a6268;
+}
+
+.thank-you-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.thank-you-message .success-icon {
+    font-.course-details-section {
+    background-color: #f9f9f9;
+    padding: 40px 0;
+}
+
+.course-details-section .container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.course-content-area {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.course-main-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #0056b3;
+    margin-bottom: 20px;
+}
+
+.course-content-area p {
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.enroll-section {
+    display: flex;
+    align-items: center;
+    background-color: #007bff;
+    color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.enroll-icon {
+    font-size: 3em;
+    margin-right: 20px;
+}
+
+.enroll-text h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+.enroll-text p {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.enroll-button {
+    margin-left: auto;
+}
+
+.enroll-button .btn {
+    background-color: #fff;
+    color: #007bff;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.enroll-button .btn:hover {
+    background-color: #f1f1f1;
+    color: #0056b3;
+}
+size: 3em;
+    color: #28a745; /* Green for success */
+    margin-bottom: 15px;
+}
+
+.thank-you-message h3 {
+    color: #28a745;
+}
+
+.thank-you-message p {
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.thank-you-message .correction-info {
+    font-size: 0.9em;
+    color: var(--text-color-light);
+}
+
+.thank-you-message .auto-close-text {
+    font-size: 0.8em;
+    color: #999;
+}
+/* RSCIT Page Enhancements */
+
+/* ==========================================================================
+   14. Why Choose Us Section
+   ========================================================================== */
+
+.why-choose-us {
+    padding: 60px 0;
+    background-color: var(--surface-color);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-icon {
+    font-size: 3em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover .feature-icon {
+    transform: scale(1.2) rotate(10deg);
+}
+
+.feature-item h3 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.feature-item p {
+    color: var(--text-color-light);
+    line-height: 1.6;
+}
+/* ==========================================================================
+   15. Testimonials Section - Enhanced
+   ========================================================================== */
+
+.testimonials {
+    padding: 60px 0;
+    background-color: var(--background-color);
+}
+
+.testimonial-carousel-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.testimonial-carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.testimonial-card {
+    flex: 0 0 100%; /* Show one card at a time on small screens */
+    max-width: 100%;
+    background-color: var(--surface-color);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+    border-left: 5px solid var(--primary-color);
+    margin: 0 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .testimonial-card {
+        flex: 0 0 calc(50% - 30px); /* Show two cards on medium screens */
+        max-width: calc(50% - 30px);
+    }
+}
+
+@media (min-width: 1024px) {
+    .testimonial-card {
+        flex: 0 0 calc(33.33% - 30px); /* Show three cards on large screens */
+        max-width: calc(33.33% - 30px);
+    }
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.testimonial-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    border: 3px solid var(--primary-color);
+}
+
+.testimonial-student-info {
+    text-align: left;
+}
+
+.testimonial-student-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--primary-color-dark);
+    margin: 0;
+}
+
+.testimonial-course {
+    font-size: 0.9em;
+    color: #777;
+    margin: 0;
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: var(--text-color-light);
+    margin-bottom: 20px;
+    line-height: 1.7;
+    flex-grow: 1; /* Allows text to take available space */
+}
+
+.testimonial-social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: auto; /* Pushes social links to the bottom */
+}
+
+.testimonial-social .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease-in-out;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial-social .social-icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.testimonial-social .social-icon.facebook {
+    background-color: #1877F2;
+}
+
+.testimonial-social .social-icon.linkedin {
+    background-color: #0A66C2;
+}
+
+.testimonial-social .social-icon.twitter {
+    background-color: #000000;
+}
+
+/* ==========================================================================
+   Site Footer - Enhanced
+   ========================================================================== */
+
+.site-footer {
+    background: #34495e; /* Changed to #34495e as requested */
+    color: #fff; /* Changed to white for better readability */
+    padding: 60px 0 20px 0;
+    border-top: 4px solid var(--border-color); /* Use a neutral border color */
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.05); /* Lighter shadow */
+}
+
+@keyframes fadeInUpFooter {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.site-footer .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.footer-widgets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px; /* Increased gap */
+    margin-bottom: 40px;
+}
+
+.widget {
+    min-width: 0; /* Reset min-width for grid */
+    margin-bottom: 0; /* Remove margin as gap is used */
+}
+
+.widget h3 {
+    color: var(--surface-color);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    font-size: 1.25em;
+    font-weight: 600;
+}
+
+.widget p,
+.widget .contact-info-details p,
+.widget .contact-info-details p a span {
+    line-height: 1.7;
+    color: #fff; /* Changed to white */
+    word-wrap: break-word; /* Ensure long words break and wrap */
+    overflow-wrap: break-word; /* Ensure long words break and wrap */
+    max-width: 100%; /* Ensure content within paragraphs respects widget width */
+}
+
+.widget img {
+    max-width: 100%; /* Ensure images within widgets are responsive */
+    height: auto;
+    display: block; /* Remove extra space below images */
+}
+
+/* Links Styling */
+.widget .quick-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.widget .quick-links li {
+    margin-bottom: 12px;
+    position: relative;
+    left: 0;
+    transition: left 0.3s ease-in-out;
+}
+
+.widget .quick-links li:hover {
+    left: 5px; /* Nudge link on hover */
+}
+
+.widget .quick-links li a, .widget .quick-links li a:visited {
+    color: #fff; /* Changed to white */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.widget .quick-links li a:hover {
+    color: var(--primary-color);
+}
+
+/* Contact Info Styling */
+.widget .contact-info-details p a {
+    text-decoration: none;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    transition: color 0.3s ease;
+}
+
+.widget .contact-info-details p a:hover {
+    color: var(--primary-color);
+}
+
+.widget .contact-info-details p > a:not([href*="google"]) {
+    display: inline;
+}
+
+.widget .contact-info-details .whatsapp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #25D366;
+    font-weight: bold;
+}
+
+.widget .contact-info-details .whatsapp-link:hover {
+    color: #fff;
+}
+
+.contact-widget .contact-info-details a {
+    color: #fff;
+}
+.contact-widget .contact-info-details a.whatsapp-link {
+    color: #25D366;
+}
+
+
+/* Social Links Styling */
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background-color: transparent; /* Changed to transparent */
+    color: #fff; /* Icon color remains white */
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease-in-out;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.social-icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.social-icon i {
+    color: #fff; /* Ensure icon color is white */
+}
+
+.social-icon.facebook { background-color: #1877F2; }
+.social-icon.twitter { background-color: #000000; }
+.social-icon.instagram { background: #d6249f; background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%); }
+.social-icon.linkedin { background-color: #0A66C2; }
+
+/* Newsletter Form */
+.newsletter-form {
+    display: flex;
+    margin-top: 20px;
+}
+
+.newsletter-form input[type="email"] {
+    flex-grow: 1;
+    padding: 12px;
+    border: 2px solid #34495e;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+    background-color: #1d2b38;
+    color: #ecf0f1;
+    transition: border-color 0.3s;
+    min-width: 0;
+}
+
+.newsletter-form input[type="email"]:focus {
+    border-color: var(--primary-color);
+}
+
+.newsletter-form input[type="email"]::placeholder {
+    color: #7f8c8d;
+}
+
+.newsletter-form button {
+    padding: 12px 18px;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--primary-color-dark);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #34495e;
+    padding-top: 20px;
+    margin-top: 20px; /* Space above bottom bar */
+    color: #fff; /* Changed to white */
+}
+
+.footer-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #82c4ff;
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Owner/Director Profile Section
+   ========================================================================== */
+
+.owner-profile {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+.owner-card {
+    background-color: var(--surface-color);
+    padding: 40px;
+    border-radius: 15px; /* Softer border-radius */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Deeper shadow */
+    max-width: 900px; /* Increased max-width for a wider layout */
+    margin: 40px auto 0 auto;
+    display: flex;
+    flex-direction: column; /* Default to column for mobile */
+    align-items: center;
+    text-align: center;
+    border-top: 4px solid var(--primary-color); /* Moved border to the top */
+    border-bottom: none;
+}
+
+/* Two-column layout for larger screens */
+@media (min-width: 768px) {
+    .owner-card {
+        flex-direction: row; /* Switch to row layout */
+        text-align: left;   /* Align text to the left */
+        align-items: flex-start; /* Align items to the top */
+        gap: 40px; /* Add gap between columns */
+    }
+}
+
+/* Column for Photo and Social Icons */
+.owner-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.owner-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 5px solid var(--surface-color);
+    box-shadow: 0 0 0 6px var(--primary-color), 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.owner-photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 7px var(--primary-color-dark), 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.owner-name {
+    font-size: 1.8em;
+    color: var(--primary-color-dark);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.owner-title {
+    font-size: 1.1em;
+    color: var(--text-color-light);
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+/* Social media links styling */
+.owner-social {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.owner-social .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease-in-out;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.owner-social .social-icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.owner-social .social-icon.facebook { background-color: #1877F2; }
+.owner-social .social-icon.linkedin { background-color: #0A66C2; }
+.owner-social .social-icon.twitter { background-color: #000000; }
+
+
+/* Column for the description */
+.owner-details {
+    flex-grow: 1;
+}
+
+.owner-description {
+    font-size: 1.05em;
+    line-height: 1.8;
+    color: var(--text-color);
+    border-top: 1px solid var(--border-color-light);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .owner-description {
+        border-top: none;
+        padding-top: 0;
+        margin-top: 0;
+        border-left: 2px solid var(--primary-color);
+        padding-left: 30px;
+    }
+}
+
+
+.testimonial-social .social-icon.twitter {
+    background-color: #000000;
+}
+
+/* ==========================================================================
+   Faculty Profile Page - Professional Redesign
+   ========================================================================== */
+
+.faculty-profile-section {
+    padding: 60px 0;
+    background-color: var(--background-color);
+}
+
+.faculty-profile-card.professional {
+    background-color: var(--surface-color);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 15px; /* Softer radius */
+    max-width: 900px;
+    margin: 40px auto 0 auto;
+    border-left: none; /* Remove old border */
+    padding: 0; /* Remove padding to use internal containers */
+    overflow: hidden; /* To contain the new design */
+}
+
+.faculty-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #f8f9fa;
+    padding: 40px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.professional .faculty-image {
+    flex-shrink: 0;
+}
+
+.professional .faculty-image img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 6px solid var(--surface-color);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.faculty-header-details {
+    flex-grow: 1;
+}
+
+.professional .faculty-name {
+    font-size: 2.2em;
+    margin-bottom: 5px;
+}
+
+.professional .faculty-title {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.faculty-social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.faculty-social-links .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: var(--text-color-light);
+    background-color: var(--hover-color);
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    font-size: 18px;
+}
+
+.faculty-social-links .social-icon:hover {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    transform: translateY(-3px);
+}
+
+.faculty-body {
+    padding: 40px;
+}
+
+.faculty-bio h3 {
+    font-size: 1.5em;
+    color: var(--primary-color-dark);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--hover-color);
+    padding-bottom: 10px;
+}
+
+.faculty-bio p {
+    font-size: 1.05em;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+.faculty-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.info-block {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.info-block h4 {
+    font-size: 1.2em;
+    color: var(--primary-color-dark);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-block ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-block ul li {
+    color: var(--text-color-light);
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.info-block ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    .faculty-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .faculty-social-links {
+        justify-content: center;
+    }
+    .professional .faculty-name {
+        font-size: 2em;
+    }
+    .professional .faculty-title {
+        font-size: 1.1em;
+    }
+}
+
+
+.testimonial-card {
+    flex: 0 0 100%; /* Show one card at a time on small screens */
+    max-width: 100%;
+    background-color: var(--surface-color);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+    border-left: 5px solid var(--primary-color);
+    margin: 0 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .testimonial-card {
+        flex: 0 0 calc(50% - 30px); /* Show two cards on medium screens */
+    max-width: calc(50% - 30px);
+    }
+}
+
+@media (min-width: 1024px) {
+    .testimonial-card {
+        flex: 0 0 calc(33.33% - 30px); /* Show three cards on large screens */
+        max-width: calc(33.33% - 30px);
+    }
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.testimonial-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    border: 3px solid var(--primary-color);
+}
+
+.testimonial-student-info {
+    text-align: left;
+}
+
+.testimonial-student-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--primary-color-dark);
+    margin: 0;
+}
+
+.testimonial-course {
+    font-size: 0.9em;
+    color: #777;
+    margin: 0;
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: var(--text-color-light);
+    margin-bottom: 20px;
+    line-height: 1.7;
+    flex-grow: 1; /* Allows text to take available space */
+}
+
+.testimonial-social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: auto; /* Pushes social links to the bottom */
+}
+
+.testimonial-social .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease-in-out;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial-social .social-icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.testimonial-social .social-icon.facebook {
+    background-color: #1877F2;
+}
+
+.testimonial-social .social-icon.linkedin {
+    background-color: #0A66C2;
+}
+
+.testimonial-social .social-icon.twitter {
+    background-color: #000000;
+}
